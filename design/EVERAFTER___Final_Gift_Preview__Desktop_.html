@@ -1,0 +1,384 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Gift Preview — EVERAFTER</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e9302da332392ba9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#C9A461',
+        'champagne-tint': '#FFEED7',
+        'rose-pink': '#D96B8A',
+        'deep-plum': '#4A1942',
+        'warm-ivory': '#FDF9F6',
+        'soft-lavender': '#F3ECF9',
+        'blush-pink': '#FBE8EE',
+        'ruby-red': '#9E1B32',
+        'emerald-deep': '#0F2922',
+        'midnight-blue': '#0D1528',
+        'burgundy-deep': '#3B1020',
+        'light-primary': '#31032C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A1942',
+        'light-on-primary-container': '#FFECF6',
+        'light-secondary': '#9E3C5B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD9E0',
+        'light-on-secondary-container': '#3F0019',
+        'light-tertiary': '#5D4206',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEED7',
+        'light-on-tertiary-container': '#271900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F6',
+        'light-on-background': '#1C1B1A',
+        'light-surface': '#FDF9F6',
+        'light-surface-dim': '#DDD9D6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F0',
+        'light-surface-container': '#F1EDEA',
+        'light-surface-container-high': '#EBE7E4',
+        'light-surface-container-highest': '#E5E2DF',
+        'light-on-surface': '#1C1B1A',
+        'light-surface-variant': '#EFDEE7',
+        'light-on-surface-variant': '#4F434B',
+        'light-outline': '#81737B',
+        'light-outline-variant': '#D3C2CB',
+        'light-inverse-surface': '#31302F',
+        'light-inverse-on-surface': '#F4F0ED',
+        'light-inverse-primary': '#F6B1E3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#F6B1E3',
+        'dark-on-primary': '#4F1D46',
+        'dark-primary-container': '#4A1942',
+        'dark-on-primary-container': '#FFECF6',
+        'dark-secondary': '#FFB1C3',
+        'dark-on-secondary': '#610B2D',
+        'dark-secondary-container': '#7F2443',
+        'dark-on-secondary-container': '#FFD9E0',
+        'dark-tertiary': '#E8C17B',
+        'dark-on-tertiary': '#412D00',
+        'dark-tertiary-container': '#3C2900',
+        'dark-on-tertiary-container': '#FFEED7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141312',
+        'dark-on-background': '#E5E2DF',
+        'dark-surface': '#141312',
+        'dark-surface-dim': '#141312',
+        'dark-surface-bright': '#3A3937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1C1B1A',
+        'dark-surface-container': '#201F1E',
+        'dark-surface-container-high': '#2B2A28',
+        'dark-surface-container-highest': '#353533',
+        'dark-on-surface': '#E5E2DF',
+        'dark-surface-variant': '#4F434B',
+        'dark-on-surface-variant': '#D3C2CB',
+        'dark-outline': '#9B8D95',
+        'dark-outline-variant': '#4F434B',
+        'dark-inverse-surface': '#E5E2DF',
+        'dark-inverse-on-surface': '#31302F',
+        'dark-inverse-primary': '#834B77',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-lift': '320ms',
+        'surface-enter': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-lift': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=PT+Sans:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    @keyframes sparklePulse {
+      0%, 100% { opacity: 0.45; transform: scale(0.95); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+    .animate-float { animation: floatSlow 6s ease-in-out infinite; }
+    .animate-sparkle { animation: sparklePulse 3.5s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-float, .animate-sparkle { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background antialiased selection:bg-soft-lavender selection:text-light-primary">
+  <div class="min-h-screen relative overflow-x-hidden bg-gradient-to-b from-warm-ivory via-blush-pink/45 to-soft-lavender/65">
+
+    <!-- Ambient Celebration Glow & Sparkles -->
+    <div aria-hidden="true" class="pointer-events-none absolute top-0 left-1/3 w-96 h-96 rounded-full bg-champagne-tint/70 blur-3xl -translate-y-1/3"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute top-64 right-1/4 w-96 h-96 rounded-full bg-soft-lavender/80 blur-3xl"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute top-28 left-16 text-champagne-gold animate-sparkle">
+      <span class="material-symbols-outlined text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;">auto_awesome</span>
+    </div>
+    <div aria-hidden="true" class="pointer-events-none absolute top-44 right-20 text-rose-pink animate-sparkle">
+      <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+    </div>
+
+    <!-- PREVIEW BAR HEADER -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-warm-ivory/80 border-b border-light-outline-variant/40">
+      <div class="max-w-6xl mx-auto px-8 py-4 flex items-center justify-between gap-6">
+        <a href="../everafter-studio-desktop/EverafterStudioDesktop.html" class="inline-flex items-center gap-2 font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-md">Back to Studio</span>
+        </a>
+
+        <div class="flex items-center gap-3">
+          <span class="material-symbols-outlined text-champagne-gold text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">featured_seasonal_and_gifts</span>
+          <span class="font-display text-headline-sm tracking-widest text-light-primary" data-design-text-token="headline-sm">EVERAFTER</span>
+          <span class="px-3 py-1 rounded-full bg-soft-lavender text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Recipient Preview</span>
+        </div>
+
+        <!-- Background Music Controls -->
+        <button id="music-control-btn" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-light-surface-container-lowest/90 border border-champagne-gold/45 text-light-primary font-label text-label-sm shadow-sm hover:bg-soft-lavender transition-colors">
+          <span id="music-icon" class="material-symbols-outlined text-champagne-gold text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">pause_circle</span>
+          <span id="music-status" data-design-text-token="label-sm">Golden Hour · Playing</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-8 py-14 flex flex-col gap-20">
+
+      <!-- FULL-SCREEN GIFT PRESENTATION -->
+      <section class="rounded-2xl bg-light-surface-container-lowest/75 backdrop-blur-md border border-light-surface-bright p-12 shadow-2xl grid grid-cols-12 items-center gap-12">
+        <!-- Left: Interactive 3D Gift Box & Opening Sequence -->
+        <div class="col-span-6 flex flex-col items-center gap-6">
+          <div class="w-full rounded-2xl p-3 bg-gradient-to-br from-blush-pink/50 via-warm-ivory to-soft-lavender/50 border border-champagne-gold/35 shadow-xl animate-float">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD7e5p0AHGfzg-geFwNGb8qLflU3sx6qWDrTyuJoRqvadgAnDnRHwvDxACCeUQXi8L3q2TMl8BUYMFLBCmmDdKyKFk8adxoaWKRhLGRtIzikbnJCHPJZfqio8kDh84l-5m3rWQcMb5HqJeBefLKKTjmzn3Nqp2xUfJUfejgszyIWlZons29nOPZ5V-D9gvm4z8MUJ9AzWfzeXr2uLGWo00hrDR_jBEsanRRxdpeWOLcnQPYZB4hmA" alt="Interactive 3D luxury floating gift box tied with glowing champagne gold ribbons" class="w-full aspect-square object-cover rounded-xl" data-stitch-original-src="53bd2a9946c39d27===../../images/hero_gift_box.jpg">
+          </div>
+
+          <button id="open-sequence-btn" type="button" class="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-lg transition-transform duration-state-change hover:-translate-y-0.5">
+            <span class="material-symbols-outlined text-title-md text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">redeem</span>
+            <span id="open-sequence-label" data-design-text-token="label-lg">Open Gift Experience</span>
+          </button>
+        </div>
+
+        <!-- Right: Personalised Recipient Name, Personal Message Reveal & Photo Memories -->
+        <div class="col-span-6 flex flex-col gap-6">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">October 14, 2026 · 30th Birthday</span>
+            <h1 class="font-display text-display-lg text-light-primary text-balance" data-design-text-token="display-lg">
+              For Claire Bennett.
+            </h1>
+          </div>
+
+          <!-- Personal Message Reveal Card -->
+          <article id="message-reveal-panel" class="rounded-2xl bg-warm-ivory/95 border border-champagne-gold/45 p-7 shadow-md flex flex-col gap-3">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Personal Message</span>
+              <span class="material-symbols-outlined text-rose-pink text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+            </div>
+            <p class="font-body text-body-lg text-light-on-surface text-pretty" data-design-text-token="body-lg">
+              “Thirty luminous years of kindness, laughter, and unforgettable adventures. Thank you for making every ordinary day feel extraordinary.”
+            </p>
+            <span class="font-display italic text-headline-sm text-light-primary pt-2 border-t border-light-outline-variant/35" data-design-text-token="headline-sm">
+              With love, Maya Lin
+            </span>
+          </article>
+
+          <!-- Photo Memories Strip -->
+          <div class="flex flex-col gap-3">
+            <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Photo Memories</span>
+            <div class="grid grid-cols-3 gap-4">
+              <figure class="rounded-xl bg-warm-ivory p-2 shadow-sm border border-light-outline-variant/40 flex flex-col gap-1.5">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHNGe5hx2aNw-jxLg74ANW7b47WXKOzSnxkxUaYbg_-6nA7BC-t7nfJ9XMGw2espa3dcyfxaqkfqSP2J1jMw7ycYPLdjA9tG1qa1_OI8UkVSsRGsGjMDiVpXJV5DYRIXX4p8QZoK4VB0rItY-Mw6T2xXna8mtA1cVdWc9YfgFhg5ZgzZvjID7yL_sCw7Wxr2qH_ytE_xtDXEiPsMbt1IC7LQnNVzmLmZoVEXv1HM_QK7XK4u3WQjU" alt="Birthday sparklers memory" class="w-full h-28 object-cover rounded-lg" data-stitch-original-src="7f15c916cfa90216===../../images/memory_photo_1.jpg">
+                <figcaption class="font-label text-label-sm text-light-on-surface-variant px-1" data-design-text-token="label-sm">London</figcaption>
+              </figure>
+              <figure class="rounded-xl bg-warm-ivory p-2 shadow-sm border border-light-outline-variant/40 flex flex-col gap-1.5">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKaj1CTE00P2CCmMv1lM8o-RE16NbGZzk_4ofCL7EF8_Bov6FfWofsC2TQd63fUrBV2mFaH_irMjwEugMSqy71Dgdssk2UvWW_lm2PqZCminelCA7gTHmITL4PrxsbXpDR7x0BkJLjmDU_HzrlNIX_FUziEe9jg5x0bb4IyJsGbby13sWH1mLSs74QoN9Z2jnnOlQks89HfVBHdOMUyaPYZcx7bSRz4D6AILTO28F-yKq6A_fqu21CpqB_" alt="Paris cafe memory" class="w-full h-28 object-cover rounded-lg" data-stitch-original-src="2927ac530196ef7d===../../images/birthday_memory_1.jpg">
+                <figcaption class="font-label text-label-sm text-light-on-surface-variant px-1" data-design-text-token="label-sm">Montmartre</figcaption>
+              </figure>
+              <figure class="rounded-xl bg-warm-ivory p-2 shadow-sm border border-light-outline-variant/40 flex flex-col gap-1.5">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAJ20Z1wpPFdoGsUi2L_nIPI44_a7R0pztjo0hjTEXU7tEnqqQ4SLer9V8GH1m0N7PtGjAHkW0kjvB1cQDTjltBpETH6oXDWbIr8EZ47dbiaaZjQ1dnOdOCE4rNZidVqOLO6x6EB1lMZ3BjJiCQqCeIbeizzUGi4NiwfQcMLeRb0GN34oWq_H2TnMp3ikD48ah3UgT205GvDadMYgwV9urXpqm8rW0qSKyePdpe1fvbeTI3lHYM29J" alt="Holiday memory" class="w-full h-28 object-cover rounded-lg" data-stitch-original-src="dce33e996ccdf085===../../images/memory_photo_2.jpg">
+                <figcaption class="font-label text-label-sm text-light-on-surface-variant px-1" data-design-text-token="label-sm">Winter Eve</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CELEBRATORY CONFIRMATION LAYOUT: "Your Surprise Is Ready!" -->
+      <section class="rounded-2xl bg-gradient-to-br from-soft-lavender via-blush-pink/75 to-champagne-tint/75 border border-champagne-gold/50 p-12 shadow-2xl flex flex-col items-center text-center gap-8">
+        <div class="w-16 h-16 rounded-full bg-light-surface-container-lowest border border-champagne-gold/50 shadow-md flex items-center justify-center">
+          <span class="material-symbols-outlined text-champagne-gold text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">celebration</span>
+        </div>
+
+        <div class="flex flex-col items-center gap-3 max-w-2xl">
+          <h2 class="font-display text-display-md text-light-primary text-balance" data-design-text-token="display-md">
+            Your Surprise Is Ready!
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Everything looks magical. Review your keepsake, share a private preview link, or continue to payment to publish it forever.
+          </p>
+        </div>
+
+        <!-- Shareable Link Pill -->
+        <div class="inline-flex items-center gap-4 px-6 py-3 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant/60 shadow-sm">
+          <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">everafter.gift/claire-30</span>
+          <button id="copy-link-btn" type="button" class="font-label text-label-sm text-light-secondary hover:text-light-primary">
+            <span id="copy-link-text" data-design-text-token="label-sm">Copy Link</span>
+          </button>
+        </div>
+
+        <!-- Confirmation Actions: Edit My Gift, Share Preview, Continue to Payment -->
+        <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+          <a href="../everafter-studio-desktop/EverafterStudioDesktop.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant text-light-primary font-label text-label-md shadow-sm transition-transform duration-state-change hover:-translate-y-0.5">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">edit</span>
+            <span data-design-text-token="label-md">Edit My Gift</span>
+          </a>
+
+          <button id="share-preview-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant text-light-primary font-label text-label-md shadow-sm transition-transform duration-state-change hover:-translate-y-0.5">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">ios_share</span>
+            <span id="share-preview-text" data-design-text-token="label-md">Share Preview</span>
+          </button>
+
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md shadow-xl transition-transform duration-state-change hover:-translate-y-0.5 hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-body-md text-champagne-gold" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+            <span data-design-text-token="label-md">Continue to Payment</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SIMPLE FOOTER -->
+    <footer class="border-t border-light-outline-variant/40 bg-warm-ivory/75 backdrop-blur-md py-8 px-8">
+      <div class="max-w-6xl mx-auto flex items-center justify-between">
+        <span class="font-display text-headline-sm tracking-widest text-light-primary" data-design-text-token="headline-sm">EVERAFTER</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">A little website. A lifetime of memories.</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Secure Checkout · Instant Delivery</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var musicBtn = document.getElementById('music-control-btn');
+      var musicIcon = document.getElementById('music-icon');
+      var musicStatus = document.getElementById('music-status');
+      var playing = true;
+      if (musicBtn && musicIcon && musicStatus) {
+        musicBtn.addEventListener('click', function () {
+          playing = !playing;
+          musicIcon.textContent = playing ? 'pause_circle' : 'play_circle';
+          musicStatus.textContent = playing ? 'Golden Hour · Playing' : 'Golden Hour · Paused';
+        });
+      }
+
+      var openBtn = document.getElementById('open-sequence-btn');
+      var openLabel = document.getElementById('open-sequence-label');
+      if (openBtn && openLabel) {
+        openBtn.addEventListener('click', function () {
+          openLabel.textContent = 'Surprise Unwrapped!';
+        });
+      }
+
+      var copyBtn = document.getElementById('copy-link-btn');
+      var copyText = document.getElementById('copy-link-text');
+      if (copyBtn && copyText) {
+        copyBtn.addEventListener('click', function () {
+          copyText.textContent = 'Copied!';
+        });
+      }
+
+      var shareBtn = document.getElementById('share-preview-btn');
+      var shareText = document.getElementById('share-preview-text');
+      if (shareBtn && shareText) {
+        shareBtn.addEventListener('click', function () {
+          shareText.textContent = 'Preview Link Copied';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

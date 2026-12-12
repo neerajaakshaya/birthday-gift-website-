@@ -1,0 +1,602 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing &amp; Checkout — EVERAFTER</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e9302da332392ba9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#C9A461',
+        'champagne-tint': '#FFEED7',
+        'rose-pink': '#D96B8A',
+        'deep-plum': '#4A1942',
+        'warm-ivory': '#FDF9F6',
+        'soft-lavender': '#F3ECF9',
+        'blush-pink': '#FBE8EE',
+        'ruby-red': '#9E1B32',
+        'emerald-deep': '#0F2922',
+        'midnight-blue': '#0D1528',
+        'burgundy-deep': '#3B1020',
+        'light-primary': '#31032C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A1942',
+        'light-on-primary-container': '#FFECF6',
+        'light-secondary': '#9E3C5B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD9E0',
+        'light-on-secondary-container': '#3F0019',
+        'light-tertiary': '#5D4206',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEED7',
+        'light-on-tertiary-container': '#271900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F6',
+        'light-on-background': '#1C1B1A',
+        'light-surface': '#FDF9F6',
+        'light-surface-dim': '#DDD9D6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F0',
+        'light-surface-container': '#F1EDEA',
+        'light-surface-container-high': '#EBE7E4',
+        'light-surface-container-highest': '#E5E2DF',
+        'light-on-surface': '#1C1B1A',
+        'light-surface-variant': '#EFDEE7',
+        'light-on-surface-variant': '#4F434B',
+        'light-outline': '#81737B',
+        'light-outline-variant': '#D3C2CB',
+        'light-inverse-surface': '#31302F',
+        'light-inverse-on-surface': '#F4F0ED',
+        'light-inverse-primary': '#F6B1E3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#F6B1E3',
+        'dark-on-primary': '#4F1D46',
+        'dark-primary-container': '#4A1942',
+        'dark-on-primary-container': '#FFECF6',
+        'dark-secondary': '#FFB1C3',
+        'dark-on-secondary': '#610B2D',
+        'dark-secondary-container': '#7F2443',
+        'dark-on-secondary-container': '#FFD9E0',
+        'dark-tertiary': '#E8C17B',
+        'dark-on-tertiary': '#412D00',
+        'dark-tertiary-container': '#3C2900',
+        'dark-on-tertiary-container': '#FFEED7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141312',
+        'dark-on-background': '#E5E2DF',
+        'dark-surface': '#141312',
+        'dark-surface-dim': '#141312',
+        'dark-surface-bright': '#3A3937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1C1B1A',
+        'dark-surface-container': '#201F1E',
+        'dark-surface-container-high': '#2B2A28',
+        'dark-surface-container-highest': '#353533',
+        'dark-on-surface': '#E5E2DF',
+        'dark-surface-variant': '#4F434B',
+        'dark-on-surface-variant': '#D3C2CB',
+        'dark-outline': '#9B8D95',
+        'dark-outline-variant': '#4F434B',
+        'dark-inverse-surface': '#E5E2DF',
+        'dark-inverse-on-surface': '#31302F',
+        'dark-inverse-primary': '#834B77',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-lift': '320ms',
+        'surface-enter': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-lift': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=PT+Sans:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background antialiased selection:bg-soft-lavender selection:text-light-primary">
+  <div class="min-h-screen relative overflow-x-hidden bg-gradient-to-b from-warm-ivory via-soft-lavender/40 to-blush-pink/30 flex flex-col justify-between">
+
+    <!-- CHECKOUT HEADER -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-warm-ivory/85 border-b border-light-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-8 py-4 flex items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <a href="../everafter-free-preview-desktop/EverafterFreePreviewDesktop.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-md">Back to Preview</span>
+          </a>
+          <span class="text-light-outline-variant" aria-hidden="true">|</span>
+          <a href="../everafter-home-desktop/EverafterHomepageDesktop.html" class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-champagne-gold text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">featured_seasonal_and_gifts</span>
+            <span class="font-display text-headline-sm tracking-widest text-light-primary" data-design-text-token="headline-sm">EVERAFTER</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-2 px-4 py-1.5 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant/50">
+          <span class="material-symbols-outlined text-champagne-gold text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+          <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">256-Bit Encrypted Checkout</span>
+        </div>
+
+        <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">everafter.gift/claire-30</span>
+      </div>
+    </header>
+
+    <main class="max-w-7xl w-full mx-auto px-8 py-12 flex flex-col gap-12">
+
+      <!-- HEADING -->
+      <section class="text-center flex flex-col items-center gap-3 max-w-3xl mx-auto">
+        <span class="font-label text-label-sm text-light-secondary uppercase tracking-widest" data-design-text-token="label-sm">Step 4 · Unlock &amp; Share Forever</span>
+        <h1 class="font-display text-display-md text-light-primary text-balance" data-design-text-token="display-md">
+          Choose Your Perfect Gift Experience.
+        </h1>
+        <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+          Select a keepsake tier for Claire Bennett&#39;s Birthday surprise. Your custom gift link is generated immediately upon payment verification.
+        </p>
+      </section>
+
+      <!-- THREE PRICING PACKAGES -->
+      <section aria-label="Pricing Packages" class="grid grid-cols-3 gap-7 items-stretch">
+
+        <!-- ESSENTIAL – ₹149 -->
+        <article class="pkg-card rounded-2xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 p-8 shadow-lg flex flex-col justify-between gap-6 transition-all" data-pkg="Essential" data-price="149">
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md uppercase tracking-wider text-light-on-surface-variant" data-design-text-token="label-md">Essential</span>
+            </div>
+
+            <div class="flex items-baseline gap-2">
+              <span class="font-display text-display-md text-light-primary" data-design-text-token="display-md">₹149</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">one-time</span>
+            </div>
+
+            <ul class="flex flex-col gap-3 pt-2 border-t border-light-outline-variant/40">
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Personalised gift website</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Names and messages</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Photo gallery</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Unique shareable link</span>
+              </li>
+            </ul>
+          </div>
+
+          <button type="button" class="pkg-select-btn w-full py-3 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary font-label text-label-md hover:bg-soft-lavender transition-colors">
+            <span data-design-text-token="label-md">Select Essential</span>
+          </button>
+        </article>
+
+        <!-- PREMIUM – ₹299 (RECOMMENDED) -->
+        <article class="pkg-card rounded-2xl bg-light-surface-container-lowest border-2 border-light-primary p-8 shadow-2xl flex flex-col justify-between gap-6 relative transition-all" data-pkg="Premium" data-price="299">
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="font-label text-label-md uppercase tracking-wider text-light-primary" data-design-text-token="label-md">Premium</span>
+              <span class="px-3.5 py-1 rounded-full bg-champagne-tint border border-champagne-gold font-label text-label-sm text-light-primary" data-design-text-token="label-sm">
+                Recommended
+              </span>
+            </div>
+
+            <div class="flex items-baseline gap-2">
+              <span class="font-display text-display-md text-light-primary" data-design-text-token="display-md">₹299</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">one-time</span>
+            </div>
+
+            <ul class="flex flex-col gap-3 pt-2 border-t border-light-outline-variant/40">
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Everything in Essential</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Interactive animations</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Background music</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Enhanced presentation</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Additional customisation</span>
+              </li>
+            </ul>
+          </div>
+
+          <button type="button" class="pkg-select-btn w-full py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-md shadow-md">
+            <span data-design-text-token="label-md">Selected: Premium</span>
+          </button>
+        </article>
+
+        <!-- LUXURY – ₹499 -->
+        <article class="pkg-card rounded-2xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 p-8 shadow-lg flex flex-col justify-between gap-6 transition-all" data-pkg="Luxury" data-price="499">
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md uppercase tracking-wider text-light-secondary" data-design-text-token="label-md">Luxury</span>
+            </div>
+
+            <div class="flex items-baseline gap-2">
+              <span class="font-display text-display-md text-light-primary" data-design-text-token="display-md">₹499</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">one-time</span>
+            </div>
+
+            <ul class="flex flex-col gap-3 pt-2 border-t border-light-outline-variant/40">
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Everything in Premium</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Cinematic presentation</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Premium visual effects</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Advanced personalisation</span>
+              </li>
+              <li class="flex items-center gap-2.5 font-body text-body-md text-light-on-surface">
+                <span class="material-symbols-outlined text-champagne-gold text-title-md" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Priority support</span>
+              </li>
+            </ul>
+          </div>
+
+          <button type="button" class="pkg-select-btn w-full py-3 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary font-label text-label-md hover:bg-soft-lavender transition-colors">
+            <span data-design-text-token="label-md">Select Luxury</span>
+          </button>
+        </article>
+
+      </section>
+
+      <!-- ORDER SUMMARY & PAYMENT SECTION -->
+      <section class="grid grid-cols-12 gap-8 items-start">
+
+        <!-- LEFT: ORDER SUMMARY & CONFIRMATION DETAILS -->
+        <div class="col-span-5 flex flex-col gap-6">
+          <div class="rounded-2xl bg-light-surface-container-lowest/90 backdrop-blur-md border border-light-outline-variant/60 p-8 shadow-xl flex flex-col gap-5">
+            <div class="flex items-center justify-between border-b border-light-outline-variant/40 pb-4">
+              <h2 class="font-display text-headline-md text-light-primary" data-design-text-token="headline-md">Order Summary</h2>
+              <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">#EA-3084</span>
+            </div>
+
+            <dl class="flex flex-col gap-3.5">
+              <div class="flex items-center justify-between">
+                <dt class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Occasion</dt>
+                <dd class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Birthday</dd>
+              </div>
+              <div class="flex items-center justify-between">
+                <dt class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Selected Experience</dt>
+                <dd class="font-label text-label-md text-light-primary" data-design-text-token="label-md">The Gift Box Reveal</dd>
+              </div>
+              <div class="flex items-center justify-between">
+                <dt class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Selected Template</dt>
+                <dd class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Velvet Candlelight 30th</dd>
+              </div>
+              <div class="flex items-center justify-between">
+                <dt class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Recipient Name</dt>
+                <dd class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Claire Bennett</dd>
+              </div>
+              <div class="flex items-center justify-between pt-3 border-t border-light-outline-variant/40">
+                <dt class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Selected Package</dt>
+                <dd id="summary-package" class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Premium</dd>
+              </div>
+            </dl>
+
+            <div class="rounded-xl bg-soft-lavender/50 border border-light-outline-variant/40 p-4 flex items-center justify-between">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Final Amount</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Includes all taxes · No recurring fees</span>
+              </div>
+              <span id="summary-total" class="font-display text-headline-lg text-light-primary" data-design-text-token="headline-lg">₹299</span>
+            </div>
+          </div>
+
+          <!-- Order Confirmation Details -->
+          <div class="rounded-2xl bg-warm-ivory/90 border border-light-outline-variant/60 p-6 shadow-md flex flex-col gap-3">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-champagne-gold text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">mark_email_read</span>
+              <h3 class="font-display text-headline-sm text-light-primary" data-design-text-token="headline-sm">Order Confirmation Details</h3>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Once your payment is verified by the gateway, your unique gift link (<span class="font-mono text-mono-md text-light-primary">everafter.gift/claire-30</span>) will be activated and sent to Maya Lin&#39;s email with your receipt.
+            </p>
+          </div>
+        </div>
+
+        <!-- RIGHT: PAYMENT METHODS & SECURE PAY BUTTON -->
+        <div class="col-span-7 rounded-2xl bg-light-surface-container-lowest/95 backdrop-blur-md border border-light-outline-variant/60 p-8 shadow-xl flex flex-col gap-6">
+          <div class="flex items-center justify-between border-b border-light-outline-variant/40 pb-4">
+            <h2 class="font-display text-headline-md text-light-primary" data-design-text-token="headline-md">Payment Method</h2>
+            <div class="flex items-center gap-1.5 text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-body-md text-champagne-gold" aria-hidden="true">lock</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">PCI-DSS Compliant</span>
+            </div>
+          </div>
+
+          <!-- Payment Method Selector -->
+          <div class="grid grid-cols-4 gap-3" role="radiogroup" aria-label="Payment Methods">
+            <button type="button" data-pay="upi" class="pay-tab rounded-xl p-3.5 border-2 border-light-primary bg-soft-lavender/60 flex flex-col items-center gap-1.5 text-center">
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">qr_code_2</span>
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">UPI</span>
+            </button>
+            <button type="button" data-pay="debit" class="pay-tab rounded-xl p-3.5 border border-light-outline-variant bg-warm-ivory/90 flex flex-col items-center gap-1.5 text-center">
+              <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant" aria-hidden="true">credit_card</span>
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Debit Card</span>
+            </button>
+            <button type="button" data-pay="credit" class="pay-tab rounded-xl p-3.5 border border-light-outline-variant bg-warm-ivory/90 flex flex-col items-center gap-1.5 text-center">
+              <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant" aria-hidden="true">payments</span>
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Credit Card</span>
+            </button>
+            <button type="button" data-pay="other" class="pay-tab rounded-xl p-3.5 border border-light-outline-variant bg-warm-ivory/90 flex flex-col items-center gap-1.5 text-center">
+              <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant" aria-hidden="true">account_balance</span>
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Other Methods</span>
+            </button>
+          </div>
+
+          <!-- Panel 1: UPI -->
+          <div id="pay-panel-upi" class="rounded-2xl bg-warm-ivory/80 border border-light-outline-variant/50 p-6 flex flex-col gap-4">
+            <div class="flex flex-col gap-1.5">
+              <label for="upi-id" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Enter UPI ID / VPA</label>
+              <input id="upi-id" type="text" placeholder="yourname@okaxis" class="w-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Supported apps:</span>
+              <span class="px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Google Pay</span>
+              <span class="px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-primary" data-design-text-token="label-sm">PhonePe</span>
+              <span class="px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Paytm</span>
+              <span class="px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-primary" data-design-text-token="label-sm">BHIM UPI</span>
+            </div>
+          </div>
+
+          <!-- Panel 2: Debit / Credit Card -->
+          <div id="pay-panel-card" hidden class="rounded-2xl bg-warm-ivory/80 border border-light-outline-variant/50 p-6 flex flex-col gap-4">
+            <div class="flex flex-col gap-1.5">
+              <label for="card-number" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Card Number</label>
+              <input id="card-number" type="text" placeholder="4532 •••• •••• 8910" class="w-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3 font-mono text-mono-md text-light-on-surface">
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1.5">
+                <label for="card-expiry" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Expiry (MM/YY)</label>
+                <input id="card-expiry" type="text" placeholder="09/29" class="w-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3 font-mono text-mono-md text-light-on-surface">
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <label for="card-cvv" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">CVV</label>
+                <input id="card-cvv" type="password" placeholder="•••" class="w-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3 font-mono text-mono-md text-light-on-surface">
+              </div>
+            </div>
+          </div>
+
+          <!-- Panel 3: Other Supported Payment Methods -->
+          <div id="pay-panel-other" hidden class="rounded-2xl bg-warm-ivory/80 border border-light-outline-variant/50 p-6 flex flex-col gap-3">
+            <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Net Banking &amp; Digital Wallets</span>
+            <select class="w-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant px-4 py-3 font-body text-body-md text-light-on-surface">
+              <option>HDFC Bank NetBanking</option>
+              <option>ICICI Bank NetBanking</option>
+              <option>State Bank of India</option>
+              <option>Axis Bank</option>
+              <option>Amazon Pay Wallet</option>
+            </select>
+          </div>
+
+          <!-- Billing Email -->
+          <div class="flex flex-col gap-1.5">
+            <label for="billing-email" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Email for Order Receipt &amp; Gift Link</label>
+            <input id="billing-email" type="email" value="maya.lin@example.com" class="w-full rounded-xl bg-warm-ivory/80 border border-light-outline-variant px-4 py-3 font-body text-body-md text-light-on-surface">
+          </div>
+
+          <!-- Pay Securely Button (Pre-verification state only) -->
+          <button type="button" id="pay-securely-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2.5 py-4 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-xl transition-transform duration-state-change hover:-translate-y-0.5 hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-title-md text-champagne-gold" aria-hidden="true">lock</span>
+            <span id="pay-btn-label" data-design-text-token="label-lg">Pay Securely</span>
+          </button>
+
+          <!-- Gateway Verification Notice (never shows premature success) -->
+          <div id="verification-notice" hidden class="rounded-xl bg-champagne-tint/60 border border-champagne-gold px-4 py-3 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-light-tertiary text-title-md" aria-hidden="true">hourglass_top</span>
+              <span class="font-body text-body-sm text-light-primary" data-design-text-token="body-sm">
+                Awaiting payment gateway verification. Once confirmed, proceed to your published gift.
+              </span>
+            </div>
+            <a href="../everafter-published-desktop/EverafterPublishedDesktop.html" class="px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm shrink-0">
+              <span>View After Verification</span>
+            </a>
+          </div>
+
+          <!-- Trust Indicators -->
+          <div class="grid grid-cols-3 gap-4 pt-3 border-t border-light-outline-variant/40">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-champagne-gold text-title-md" aria-hidden="true">enhanced_encryption</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">256-Bit SSL Security</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-champagne-gold text-title-md" aria-hidden="true">all_inclusive</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Lifetime Gift Hosting</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-champagne-gold text-title-md" aria-hidden="true">support_agent</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dedicated Care Team</span>
+            </div>
+          </div>
+
+          <!-- Privacy Policy & Terms Links -->
+          <p class="font-body text-body-sm text-light-on-surface-variant text-center">
+            By proceeding, you agree to EVERAFTER&#39;s
+            <a href="#terms" class="text-light-primary underline hover:text-light-secondary">Terms of Service</a>
+            and
+            <a href="#privacy" class="text-light-primary underline hover:text-light-secondary">Privacy Policy</a>.
+          </p>
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var cards = document.querySelectorAll('.pkg-card');
+      var sumPkg = document.getElementById('summary-package');
+      var sumTotal = document.getElementById('summary-total');
+
+      cards.forEach(function (card) {
+        var btn = card.querySelector('.pkg-select-btn');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          var pkg = card.getAttribute('data-pkg');
+          var price = card.getAttribute('data-price');
+          cards.forEach(function (c) {
+            var active = c === card;
+            var cBtn = c.querySelector('.pkg-select-btn');
+            var cName = c.getAttribute('data-pkg');
+            c.classList.toggle('border-2', active);
+            c.classList.toggle('border-light-primary', active);
+            c.classList.toggle('shadow-2xl', active);
+            c.classList.toggle('border', !active);
+            c.classList.toggle('border-light-outline-variant/60', !active);
+            if (cBtn) {
+              cBtn.className = active
+                ? 'pkg-select-btn w-full py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-md shadow-md'
+                : 'pkg-select-btn w-full py-3 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary font-label text-label-md hover:bg-soft-lavender transition-colors';
+              cBtn.querySelector('span').textContent = active ? ('Selected: ' + cName) : ('Select ' + cName);
+            }
+          });
+          if (sumPkg) sumPkg.textContent = pkg;
+          if (sumTotal) sumTotal.textContent = '₹' + price;
+        });
+      });
+
+      var payTabs = document.querySelectorAll('.pay-tab');
+      var pUpi = document.getElementById('pay-panel-upi');
+      var pCard = document.getElementById('pay-panel-card');
+      var pOther = document.getElementById('pay-panel-other');
+
+      payTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var mode = tab.getAttribute('data-pay');
+          payTabs.forEach(function (t) {
+            var active = t === tab;
+            t.classList.toggle('border-2', active);
+            t.classList.toggle('border-light-primary', active);
+            t.classList.toggle('bg-soft-lavender/60', active);
+            t.classList.toggle('border', !active);
+            t.classList.toggle('border-light-outline-variant', !active);
+            t.classList.toggle('bg-warm-ivory/90', !active);
+          });
+          if (pUpi) pUpi.toggleAttribute('hidden', mode !== 'upi');
+          if (pCard) pCard.toggleAttribute('hidden', mode !== 'debit' && mode !== 'credit');
+          if (pOther) pOther.toggleAttribute('hidden', mode !== 'other');
+        });
+      });
+
+      var payBtn = document.getElementById('pay-securely-btn');
+      var payLabel = document.getElementById('pay-btn-label');
+      var notice = document.getElementById('verification-notice');
+      if (payBtn && notice) {
+        payBtn.addEventListener('click', function () {
+          notice.removeAttribute('hidden');
+          if (payLabel) payLabel.textContent = 'Awaiting Gateway Verification...';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

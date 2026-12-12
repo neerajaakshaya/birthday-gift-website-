@@ -1,0 +1,6 @@
+{
+  "name": "EVERAFTER",
+  "description": "A little website. A lifetime of memories. Create personalised digital gift experiences filled with photographs, letters, music, and interactive keepsakes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,554 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Occasions — EVERAFTER</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e9302da332392ba9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#C9A461',
+        'champagne-tint': '#FFEED7',
+        'rose-pink': '#D96B8A',
+        'deep-plum': '#4A1942',
+        'warm-ivory': '#FDF9F6',
+        'soft-lavender': '#F3ECF9',
+        'blush-pink': '#FBE8EE',
+        'ruby-red': '#9E1B32',
+        'emerald-deep': '#0F2922',
+        'midnight-blue': '#0D1528',
+        'burgundy-deep': '#3B1020',
+        'light-primary': '#31032C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A1942',
+        'light-on-primary-container': '#FFECF6',
+        'light-secondary': '#9E3C5B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD9E0',
+        'light-on-secondary-container': '#3F0019',
+        'light-tertiary': '#5D4206',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEED7',
+        'light-on-tertiary-container': '#271900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F6',
+        'light-on-background': '#1C1B1A',
+        'light-surface': '#FDF9F6',
+        'light-surface-dim': '#DDD9D6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F0',
+        'light-surface-container': '#F1EDEA',
+        'light-surface-container-high': '#EBE7E4',
+        'light-surface-container-highest': '#E5E2DF',
+        'light-on-surface': '#1C1B1A',
+        'light-surface-variant': '#EFDEE7',
+        'light-on-surface-variant': '#4F434B',
+        'light-outline': '#81737B',
+        'light-outline-variant': '#D3C2CB',
+        'light-inverse-surface': '#31302F',
+        'light-inverse-on-surface': '#F4F0ED',
+        'light-inverse-primary': '#F6B1E3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#F6B1E3',
+        'dark-on-primary': '#4F1D46',
+        'dark-primary-container': '#4A1942',
+        'dark-on-primary-container': '#FFECF6',
+        'dark-secondary': '#FFB1C3',
+        'dark-on-secondary': '#610B2D',
+        'dark-secondary-container': '#7F2443',
+        'dark-on-secondary-container': '#FFD9E0',
+        'dark-tertiary': '#E8C17B',
+        'dark-on-tertiary': '#412D00',
+        'dark-tertiary-container': '#3C2900',
+        'dark-on-tertiary-container': '#FFEED7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141312',
+        'dark-on-background': '#E5E2DF',
+        'dark-surface': '#141312',
+        'dark-surface-dim': '#141312',
+        'dark-surface-bright': '#3A3937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1C1B1A',
+        'dark-surface-container': '#201F1E',
+        'dark-surface-container-high': '#2B2A28',
+        'dark-surface-container-highest': '#353533',
+        'dark-on-surface': '#E5E2DF',
+        'dark-surface-variant': '#4F434B',
+        'dark-on-surface-variant': '#D3C2CB',
+        'dark-outline': '#9B8D95',
+        'dark-outline-variant': '#4F434B',
+        'dark-inverse-surface': '#E5E2DF',
+        'dark-inverse-on-surface': '#31302F',
+        'dark-inverse-primary': '#834B77',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-lift': '320ms',
+        'surface-enter': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-lift': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=PT+Sans:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background antialiased selection:bg-soft-lavender selection:text-light-primary">
+  <div class="min-h-screen relative overflow-x-hidden bg-gradient-to-b from-warm-ivory via-soft-lavender/40 to-warm-ivory">
+
+    <!-- Soft ambient background light orbs -->
+    <div aria-hidden="true" class="pointer-events-none absolute top-0 left-1/3 w-96 h-96 rounded-full bg-blush-pink/55 blur-3xl -translate-y-1/3"></div>
+    <div aria-hidden="true" class="pointer-events-none absolute top-64 right-1/4 w-96 h-96 rounded-full bg-soft-lavender/70 blur-3xl"></div>
+
+    <!-- NAVIGATION (Shell Parity with Homepage) -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-warm-ivory/75 border-b border-light-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-8 py-4 flex items-center justify-between gap-8">
+        <a href="../everafter-home-desktop/EverafterHomepageDesktop.html" class="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold rounded-sm">
+          <span class="material-symbols-outlined text-champagne-gold text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">featured_seasonal_and_gifts</span>
+          <span class="font-display text-headline-sm tracking-widest text-light-primary" data-design-text-token="headline-sm">EVERAFTER</span>
+        </a>
+
+        <nav aria-label="Primary" class="flex items-center gap-8">
+          <a href="../everafter-home-desktop/EverafterHomepageDesktop.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Home</span>
+          </a>
+          <a href="#occasions-top" class="font-body text-body-md text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-md">Explore Occasions</span>
+          </a>
+          <a href="../everafter-home-desktop/EverafterHomepageDesktop.html#how-it-works" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-md">How It Works</span>
+          </a>
+          <a href="../everafter-home-desktop/EverafterHomepageDesktop.html#about" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="body-md">About</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="../everafter-my-creations-desktop/EverafterMyCreationsDesktop.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-light-surface-container-lowest/75 backdrop-blur-md border border-light-outline-variant text-light-primary font-label text-label-md transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-surface-container-lowest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+            <span data-design-text-token="label-md">Sign In</span>
+          </a>
+          <a href="../everafter-experiences-desktop/EverafterExperiencesDesktop.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-6 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md shadow-md transition-transform duration-state-change ease-state-change hover:-translate-y-0.5 hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne-gold">
+            <span data-design-text-token="label-md">Create a Gift</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="occasions-top" class="flex flex-col gap-20 pb-24">
+      <!-- PAGE HEADER & FILTER SECTION -->
+      <section class="max-w-7xl mx-auto px-8 pt-16 flex flex-col items-center text-center gap-8">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-light-surface-container-lowest/80 backdrop-blur-md border border-champagne-gold/40 shadow-sm">
+          <span class="material-symbols-outlined text-champagne-gold text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+          <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Curated 3D Digital Worlds</span>
+        </div>
+
+        <h1 class="font-display text-display-lg text-light-primary text-balance max-w-4xl" data-design-text-token="display-lg">
+          What Are We Celebrating Today?
+        </h1>
+
+        <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-2xl" data-design-text-token="body-lg">
+          Select an occasion to explore its interactive 3D atmosphere, customisable keepsake chapters, and signature templates.
+        </p>
+
+        <!-- Filter Bar -->
+        <div role="tablist" aria-label="Filter occasions" class="inline-flex flex-wrap items-center justify-center gap-2 p-2 rounded-full bg-light-surface-container-lowest/80 backdrop-blur-md border border-light-outline-variant/60 shadow-sm">
+          <button type="button" data-filter="all" aria-pressed="true" class="filter-pill px-6 py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">All Occasions</span>
+          </button>
+          <button type="button" data-filter="birthday" aria-pressed="false" class="filter-pill px-6 py-2.5 rounded-full bg-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Birthday</span>
+          </button>
+          <button type="button" data-filter="christmas" aria-pressed="false" class="filter-pill px-6 py-2.5 rounded-full bg-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Christmas</span>
+          </button>
+          <button type="button" data-filter="newyear" aria-pressed="false" class="filter-pill px-6 py-2.5 rounded-full bg-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">New Year</span>
+          </button>
+          <button type="button" data-filter="anniversary" aria-pressed="false" class="filter-pill px-6 py-2.5 rounded-full bg-transparent text-light-on-surface-variant hover:text-light-primary font-label text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">Anniversary</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- FOUR PREMIUM 3D OCCASION CARDS -->
+      <section class="max-w-7xl mx-auto px-8 w-full">
+        <div id="occasion-grid" class="grid grid-cols-2 gap-8 items-stretch">
+          <!-- BIRTHDAY -->
+          <article data-occasion="birthday" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="occasion-card group h-full rounded-2xl bg-gradient-to-br from-blush-pink via-soft-lavender to-warm-ivory border border-light-outline-variant/60 p-8 shadow-lg flex flex-col justify-between gap-6 transition-transform duration-card-lift ease-card-lift hover:-translate-y-1.5">
+            <div class="flex flex-col gap-6">
+              <div class="w-full h-72 rounded-xl overflow-hidden shadow-md bg-light-surface-container-lowest">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmm-6UmWRH1B3bsX4Yk1kLvT018WkvOZyqZWTscsk3P5oHLOAByoBpBnZPt7AsRd-sqWm0vwU1YFL1tfgRba1SfJjo61vLwHrfanjMVQ2OzorzbZuAmPHGA86QRfmHBL-FLq7U-mSWFbTClE_3HuxWTXSPl2nOJ7X7WIdlIUjTfuzquFCeFl45-3s0XHez7vz_t1azBap6YKoRgcBYYkGQhdFq8sx3z9TnwvczpHXAiTMBrtQ5EoDmtsEY" alt="3D floating birthday cake, colourful balloons, pink gift boxes and confetti" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="b623bfbde4b0335f===../../images/occasion_birthday.jpg">
+              </div>
+              <header class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-4">
+                  <h2 class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">Birthday</h2>
+                  <span class="px-3.5 py-1 rounded-full bg-light-surface-container-lowest/85 border border-light-outline-variant/50 font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">12 Templates</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Floating sculpted cake, pastel balloons, pink silk gift boxes, and joyful confetti that bursts on arrival.
+                </p>
+              </header>
+            </div>
+            <footer>
+              <a href="#featured-templates" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md shadow-sm transition-transform duration-state-change group-hover:translate-x-1">
+                <span data-design-text-token="label-md">Explore Templates</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- CHRISTMAS -->
+          <article data-occasion="christmas" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="occasion-card group h-full rounded-2xl bg-emerald-deep border border-champagne-gold/30 p-8 shadow-xl flex flex-col justify-between gap-6 transition-transform duration-card-lift ease-card-lift hover:-translate-y-1.5">
+            <div class="flex flex-col gap-6">
+              <div class="w-full h-72 rounded-xl overflow-hidden shadow-md bg-emerald-deep">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAwoav4K3VcWivcV9z63jqygLuabGNr4aifmKLYx8j9fMkyHIZgVx1i0TWf8xOIO-T9wuMGBC_mANZLS4mlsePY0pDCZZ8nH6Q92Ez89MT16o65espcChOIe0LYwrD4fXNoxUFNGiyinWap5yAfgegg-41PXIHTB3CNiG6xwiaxkJltbT8btLk4fyBQ32PWVAksx2f-ce9wo-Soy53tX941utikQX0zp_pzIxqTS5BnTseRpqW9rU8cbGcrjA" alt="Magical snowy landscape, decorated tree, emerald presents and golden lights" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="c3143b780223293b===../../images/occasion_christmas.jpg">
+              </div>
+              <header class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-4">
+                  <h2 class="font-headline text-headline-lg text-warm-ivory" data-design-text-token="headline-lg">Christmas</h2>
+                  <span class="px-3.5 py-1 rounded-full bg-ruby-red text-warm-ivory border border-champagne-gold/40 font-label text-label-sm" data-design-text-token="label-sm">9 Templates</span>
+                </div>
+                <p class="font-body text-body-md text-champagne-tint/90 text-pretty" data-design-text-token="body-md">
+                  Magical snowy scenery, a luminous decorated tree, emerald and ruby presents, and warm golden fairy lights.
+                </p>
+              </header>
+            </div>
+            <footer>
+              <a href="#featured-templates" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-champagne-gold text-light-on-background font-label text-label-md shadow-sm transition-transform duration-state-change group-hover:translate-x-1">
+                <span data-design-text-token="label-md">Explore Templates</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- NEW YEAR -->
+          <article data-occasion="newyear" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="occasion-card group h-full rounded-2xl bg-midnight-blue border border-champagne-gold/35 p-8 shadow-xl flex flex-col justify-between gap-6 transition-transform duration-card-lift ease-card-lift hover:-translate-y-1.5">
+            <div class="flex flex-col gap-6">
+              <div class="w-full h-72 rounded-xl overflow-hidden shadow-md bg-midnight-blue">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJKovVgb5mI8rjhWB5BEgCi7JCgmnRTx-7Dz7KnN-RvCpZbSfU1EH9cHy3qFmma0RpiwOSPyP8oj7_idans5qDmgCB8l1djW4TGK58aiWTEzaf_soKdywYzLdtlaMItVpyb7aq_jLL2pYb0ojGknLm58Sk2rikNgTMMMKBXtxS9CvVXzffjz-ZYrBv2UQ4s_JdYBzG48JvQckv73U2XYBhFRsQHGW-oaJB-FFkRNJ9DvhDrG0Lqf7ol-0" alt="Midnight clock, golden fireworks, sparkling particles and elegant New Year celebration" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="ad6e80ee1764bf55===../../images/occasion_newyear.jpg">
+              </div>
+              <header class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-4">
+                  <h2 class="font-headline text-headline-lg text-warm-ivory" data-design-text-token="headline-lg">New Year</h2>
+                  <span class="px-3.5 py-1 rounded-full bg-light-on-background/70 border border-champagne-gold/45 font-label text-label-sm text-champagne-tint" data-design-text-token="label-sm">7 Templates</span>
+                </div>
+                <p class="font-body text-body-md text-champagne-tint/90 text-pretty" data-design-text-token="body-md">
+                  An ornate midnight clock, golden fireworks, sparkling starlight particles, and a live countdown toast.
+                </p>
+              </header>
+            </div>
+            <footer>
+              <a href="#featured-templates" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-champagne-gold text-light-on-background font-label text-label-md shadow-sm transition-transform duration-state-change group-hover:translate-x-1">
+                <span data-design-text-token="label-md">Explore Templates</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- ANNIVERSARY -->
+          <article data-occasion="anniversary" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="occasion-card group h-full rounded-2xl bg-burgundy-deep border border-champagne-gold/35 p-8 shadow-xl flex flex-col justify-between gap-6 transition-transform duration-card-lift ease-card-lift hover:-translate-y-1.5">
+            <div class="flex flex-col gap-6">
+              <div class="w-full h-72 rounded-xl overflow-hidden shadow-md bg-burgundy-deep">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeHo2PS0QCzKKHleRalyh8Ny9eJC3Y2j5OToxdRewDkXJnNn6n4m9Ii0gEqp6jHAQsh2Zv_w96nIy0Dh-qqPhTn7_dd3k3DACE7LgEb7Ksutexd-d-phPA-ofGp3xQ1u6WjQIXRHdo6gPaf3V59E-Xm9GJICEQe5cs3pYOuKpPNqVsO1J7P96MFIuI0GYP4yDIsnlQnVmK5-XYB-fgK5UKcfeqrrTdmvoUoaDhyVYzvQ7R3fMMGYz3hGW_kKLl" alt="Romantic roses, floating hearts, silk ribbons and luxury anniversary gift boxes" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="822b0612cedf1421===../../images/occasion_anniversary.jpg">
+              </div>
+              <header class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-4">
+                  <h2 class="font-headline text-headline-lg text-warm-ivory" data-design-text-token="headline-lg">Anniversary</h2>
+                  <span class="px-3.5 py-1 rounded-full bg-blush-pink/15 border border-champagne-gold/45 font-label text-label-sm text-blush-pink" data-design-text-token="label-sm">10 Templates</span>
+                </div>
+                <p class="font-body text-body-md text-blush-pink/90 text-pretty" data-design-text-token="body-md">
+                  Velvet roses, floating crystal hearts, champagne ribbons, and luxury keepsake boxes for your story.
+                </p>
+              </header>
+            </div>
+            <footer>
+              <a href="#featured-templates" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-blush-pink text-light-primary font-label text-label-md shadow-sm transition-transform duration-state-change group-hover:translate-x-1">
+                <span data-design-text-token="label-md">Explore Templates</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- FEATURED TEMPLATES SECTION -->
+      <section id="featured-templates" class="max-w-7xl mx-auto px-8 w-full flex flex-col gap-10">
+        <div class="flex items-end justify-between gap-6">
+          <div class="flex flex-col gap-2">
+            <h2 class="font-display text-display-md text-light-primary text-balance" data-design-text-token="display-md">
+              Featured Templates
+            </h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              Handcrafted 3D experiences ready to personalise with your photographs, letters, and music.
+            </p>
+          </div>
+          <span class="font-label text-label-md text-light-secondary shrink-0" data-design-text-token="label-md">Showing 4 Signature Experiences</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-8 items-stretch">
+          <!-- Template 1: Velvet Candlelight 30th -->
+          <article data-occasion="birthday" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="template-card group h-full rounded-2xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 p-6 shadow-md flex flex-col justify-between gap-5 transition-transform duration-card-lift ease-card-lift hover:-translate-y-1">
+            <div class="flex flex-col gap-5">
+              <div class="w-full h-56 rounded-xl overflow-hidden bg-blush-pink">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-DFWpW9MBMqULEwLMXrlsJxW4ejnMoKXQtIwA3LtZPcpuStTzyxdehL0MvaP3AMYqmXLNOYCJQs2QgO-HwEYBtJ17Qg6hvsc1f6cG4T9tuAx37cGEsDreVBVBQIRac8DHm5NA9RdEUQkB2wXB_NPMsZhwIdRPSr1idq8FaVXHs4SLyAeTJMooE6vwE2uI3of7vrTUKWUzE4nbQOqJn_zFxtHrE1q0CU2oGGO1FReQbAb8sI_SlJvOo-YMTsLtdGCs2g" alt="Velvet Candlelight 30th birthday template preview" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="7cc68d0640083b4f===../../images/template_velvet_birthday.jpg">
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="px-3 py-1 rounded-full bg-blush-pink text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Birthday</span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">Photo Stack · Music · Letter</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Velvet Candlelight 30th</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant text-balance" data-design-text-token="body-md">
+                  Pastel silk ribbons, floating polaroid wishes, and a celebratory champagne toast.
+                </p>
+              </div>
+            </div>
+            <footer class="pt-2">
+              <button type="button" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-transform duration-state-change hover:-translate-y-0.5">
+                <span data-design-text-token="label-md">Use This Template</span>
+                <span class="material-symbols-outlined text-body-md text-champagne-gold" aria-hidden="true">auto_awesome</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Template 2: Snow Globe Keepsake -->
+          <article data-occasion="christmas" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="template-card group h-full rounded-2xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 p-6 shadow-md flex flex-col justify-between gap-5 transition-transform duration-card-lift ease-card-lift hover:-translate-y-1">
+            <div class="flex flex-col gap-5">
+              <div class="w-full h-56 rounded-xl overflow-hidden bg-emerald-deep">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAv5HprYu8HJw-ETjhpb3HW5TbrYDDd5RKNerkYz8jbRLPRY_LaVvFWYjiJ-KByPHGyMHMjqCgLn57gerKPhG1Ivh-aYZUrc3Pi3x72MO78VqmpRksNA_SyGuCcL6OPY7JB906Ljrq3qbQJKZj-LqYksr8f19BP3LMBRMi76kUhDzz-BKAh1k4Kg4HOw_CIr5yWuyEThSiBUbYQUTQRqpf907BICgW6lEpLJiq4o49q7rhWEbB2iSAYS4wPGh5HdxQZmac" alt="Snow Globe Keepsake Christmas template preview" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="98496fcfb42e9ff1===../../images/template_winter_wonderland.jpg">
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="px-3 py-1 rounded-full bg-emerald-deep text-warm-ivory font-label text-label-sm" data-design-text-token="label-sm">Christmas</span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">3D Gift Box · Carols · Notes</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Snow Globe Keepsake</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  An interactive glass snow globe with falling golden snow and fireside family memories.
+                </p>
+              </div>
+            </div>
+            <footer class="pt-2">
+              <button type="button" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-transform duration-state-change hover:-translate-y-0.5">
+                <span data-design-text-token="label-md">Use This Template</span>
+                <span class="material-symbols-outlined text-body-md text-champagne-gold" aria-hidden="true">auto_awesome</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Template 3: Midnight Champagne Toast -->
+          <article data-occasion="newyear" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="template-card group h-full rounded-2xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 p-6 shadow-md flex flex-col justify-between gap-5 transition-transform duration-card-lift ease-card-lift hover:-translate-y-1">
+            <div class="flex flex-col gap-5">
+              <div class="w-full h-56 rounded-xl overflow-hidden bg-midnight-blue">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCr6vPzDbff7wvE5M8q-L7ouuzQ6AtWfsExy41eHIsBE1myX93n09t9tRZmi_RhhG619Tu4LjMIKizrV0c4TH1NrD_e-FApr8upJy0TKjnoyEKv0nwoZ289McK7r9WNCvDe41Gnu3ReVUo00RLPO7sgMI92wm49KL_5ifuB4Ho25gkAfbd7vAZRp1GSW5-w-lqbbpBq4WKTnXjsBHCFNL3CEVwMB87R8Y1hnwvUrwVosFrhkrV94JVfxS5CELx1vDA" alt="Midnight Champagne Toast New Year template preview" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="542b8b4931148667===../../images/template_midnight_toast.jpg">
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="px-3 py-1 rounded-full bg-midnight-blue text-champagne-tint font-label text-label-sm" data-design-text-token="label-sm">New Year</span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">Countdown · Fireworks · Timeline</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Midnight Champagne Toast</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Year-in-review photo highlights paired with a synchronized midnight fireworks finale.
+                </p>
+              </div>
+            </div>
+            <footer class="pt-2">
+              <button type="button" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-transform duration-state-change hover:-translate-y-0.5">
+                <span data-design-text-token="label-md">Use This Template</span>
+                <span class="material-symbols-outlined text-body-md text-champagne-gold" aria-hidden="true">auto_awesome</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Template 4: Eternal Blush & Roses -->
+          <article data-occasion="anniversary" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="template-card group h-full rounded-2xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 p-6 shadow-md flex flex-col justify-between gap-5 transition-transform duration-card-lift ease-card-lift hover:-translate-y-1">
+            <div class="flex flex-col gap-5">
+              <div class="w-full h-56 rounded-xl overflow-hidden bg-burgundy-deep">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTBWllEaUshiL-F8fWnvoVsSkeuay71Dq1-ybUyVXqCHltF2SO7mtn-VYplSnrTVz38Vy_XUglqGx7boeL551hsn25xg94fAi5T82ikELjGVSTccby7yxt4IUMfdtcMPFqLLztf8gWsrTaKYwXCjgyddwCCWX8OxOpbn1MST-hz1JGwdhvc9Uy4pF0MEIBd0JlSTlUZ76QDabF144Q5vmRZ-XL_t9ITAzs7xT-rvVtxqwH-hRjG3o3SESjAaNcSLc" alt="Eternal Blush &amp; Roses Anniversary template preview" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="b34a9afbbd5a2fbe===../../images/template_eternal_roses.jpg">
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="px-3 py-1 rounded-full bg-burgundy-deep text-blush-pink font-label text-label-sm" data-design-text-token="label-sm">Anniversary</span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">Love Letter · Timeline · Song</span>
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <h3 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Eternal Blush &amp; Roses</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  A wax-sealed digital love letter and romantic milestone timeline wrapped in velvet petals.
+                </p>
+              </div>
+            </div>
+            <footer class="pt-2">
+              <button type="button" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-transform duration-state-change hover:-translate-y-0.5">
+                <span data-design-text-token="label-md">Use This Template</span>
+                <span class="material-symbols-outlined text-body-md text-champagne-gold" aria-hidden="true">auto_awesome</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER (Shell Parity with Homepage) -->
+    <footer class="border-t border-light-outline-variant/50 bg-light-surface-container-low/70 backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-8 py-14 grid grid-cols-12 gap-8 items-start">
+        <div class="col-span-4 flex flex-col gap-3">
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-champagne-gold text-headline-sm" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">featured_seasonal_and_gifts</span>
+            <span class="font-display text-headline-sm tracking-widest text-light-primary" data-design-text-token="headline-sm">EVERAFTER</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant max-w-xs" data-design-text-token="body-sm">
+            A little website. A lifetime of memories. Crafted for life’s most meaningful celebrations.
+          </p>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-3">
+          <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Navigation</span>
+          <a href="../everafter-home-desktop/EverafterHomepageDesktop.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Home</a>
+          <a href="#occasions-top" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Explore Occasions</a>
+          <a href="../everafter-home-desktop/EverafterHomepageDesktop.html#how-it-works" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">How It Works</a>
+          <a href="../everafter-home-desktop/EverafterHomepageDesktop.html#about" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">About</a>
+        </div>
+
+        <div class="col-span-3 flex flex-col gap-3">
+          <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Contact</span>
+          <a href="mailto:hello@everafter.gift" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">hello@everafter.gift</a>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">London &amp; San Francisco</span>
+        </div>
+
+        <div class="col-span-2 flex flex-col gap-3">
+          <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Connect</span>
+          <a href="#instagram" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Instagram</a>
+          <a href="#pinterest" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Pinterest</a>
+          <a href="#tiktok" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">TikTok</a>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-8 py-6 border-t border-light-outline-variant/40 flex items-center justify-between">
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">© 2026 EVERAFTER. All rights reserved.</span>
+        <div class="flex items-center gap-6">
+          <a href="#privacy" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Privacy Policy</a>
+          <a href="#terms" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" data-design-text-token="body-sm">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var pills = document.querySelectorAll('.filter-pill');
+      var cards = document.querySelectorAll('.occasion-card, .template-card');
+      pills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          var filter = pill.getAttribute('data-filter');
+          pills.forEach(function (p) {
+            var active = p === pill;
+            p.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              p.classList.add('bg-light-primary', 'text-light-on-primary');
+              p.classList.remove('bg-transparent', 'text-light-on-surface-variant');
+            } else {
+              p.classList.remove('bg-light-primary', 'text-light-on-primary');
+              p.classList.add('bg-transparent', 'text-light-on-surface-variant');
+            }
+          });
+          cards.forEach(function (card) {
+            var occ = card.getAttribute('data-occasion');
+            if (filter === 'all' || occ === filter) {
+              card.removeAttribute('hidden');
+            } else {
+              card.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

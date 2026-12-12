@@ -1,0 +1,363 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Accent Colors */
+  --color-champagne-gold: #C9A461;
+  --color-champagne-tint: #FFEED7;
+  --color-rose-pink: #D96B8A;
+  --color-deep-plum: #4A1942;
+  --color-warm-ivory: #FDF9F6;
+  --color-soft-lavender: #F3ECF9;
+  --color-blush-pink: #FBE8EE;
+  --color-ruby-red: #9E1B32;
+  --color-emerald-deep: #0F2922;
+  --color-midnight-blue: #0D1528;
+  --color-burgundy-deep: #3B1020;
+
+  /* Light Palette */
+  --color-light-primary: #31032C;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #4A1942;
+  --color-light-on-primary-container: #FFECF6;
+  --color-light-secondary: #9E3C5B;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFD9E0;
+  --color-light-on-secondary-container: #3F0019;
+  --color-light-tertiary: #5D4206;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #FFEED7;
+  --color-light-on-tertiary-container: #271900;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FDF9F6;
+  --color-light-on-background: #1C1B1A;
+  --color-light-surface: #FDF9F6;
+  --color-light-surface-dim: #DDD9D6;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F3F0;
+  --color-light-surface-container: #F1EDEA;
+  --color-light-surface-container-high: #EBE7E4;
+  --color-light-surface-container-highest: #E5E2DF;
+  --color-light-on-surface: #1C1B1A;
+  --color-light-surface-variant: #EFDEE7;
+  --color-light-on-surface-variant: #4F434B;
+  --color-light-outline: #81737B;
+  --color-light-outline-variant: #D3C2CB;
+  --color-light-inverse-surface: #31302F;
+  --color-light-inverse-on-surface: #F4F0ED;
+  --color-light-inverse-primary: #F6B1E3;
+  --color-light-shadow: #000000;
+  --color-light-scrim: #000000;
+
+  /* Dark Palette */
+  --color-dark-primary: #F6B1E3;
+  --color-dark-on-primary: #4F1D46;
+  --color-dark-primary-container: #4A1942;
+  --color-dark-on-primary-container: #FFECF6;
+  --color-dark-secondary: #FFB1C3;
+  --color-dark-on-secondary: #610B2D;
+  --color-dark-secondary-container: #7F2443;
+  --color-dark-on-secondary-container: #FFD9E0;
+  --color-dark-tertiary: #E8C17B;
+  --color-dark-on-tertiary: #412D00;
+  --color-dark-tertiary-container: #3C2900;
+  --color-dark-on-tertiary-container: #FFEED7;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #141312;
+  --color-dark-on-background: #E5E2DF;
+  --color-dark-surface: #141312;
+  --color-dark-surface-dim: #141312;
+  --color-dark-surface-bright: #3A3937;
+  --color-dark-surface-container-lowest: #0E0E0D;
+  --color-dark-surface-container-low: #1C1B1A;
+  --color-dark-surface-container: #201F1E;
+  --color-dark-surface-container-high: #2B2A28;
+  --color-dark-surface-container-highest: #353533;
+  --color-dark-on-surface: #E5E2DF;
+  --color-dark-surface-variant: #4F434B;
+  --color-dark-on-surface-variant: #D3C2CB;
+  --color-dark-outline: #9B8D95;
+  --color-dark-outline-variant: #4F434B;
+  --color-dark-inverse-surface: #E5E2DF;
+  --color-dark-inverse-on-surface: #31302F;
+  --color-dark-inverse-primary: #834B77;
+  --color-dark-shadow: #000000;
+  --color-dark-scrim: #000000;
+
+  /* Fonts */
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Cormorant Garamond", Georgia, serif;
+  --font-title: "PT Sans", sans-serif;
+  --font-body: "PT Sans", sans-serif;
+  --font-label: "PT Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+
+  /* Transition Durations & Timing */
+  --transition-duration-state-change: 180ms;
+  --transition-duration-card-lift: 320ms;
+  --transition-duration-surface-enter: 450ms;
+  --transition-timing-function-state-change: ease-out;
+  --transition-timing-function-card-lift: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-timing-function-surface-enter: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Custom Type Scale Classes Matching Stitch Tokens */
+.text-display-lg {
+  font-size: clamp(2.25rem, 4.5vw, 72px);
+  line-height: 1.06;
+  letter-spacing: -1.2px;
+  font-weight: 600;
+}
+
+.text-display-md {
+  font-size: clamp(1.875rem, 3.6vw, 56px);
+  line-height: 1.11;
+  letter-spacing: -0.8px;
+  font-weight: 600;
+}
+
+.text-headline-lg {
+  font-size: clamp(1.75rem, 2.8vw, 44px);
+  line-height: 1.14;
+  letter-spacing: -0.5px;
+  font-weight: 600;
+}
+
+.text-headline-md {
+  font-size: 32px;
+  line-height: 38px;
+  letter-spacing: -0.25px;
+  font-weight: 600;
+}
+
+.text-headline-sm {
+  font-size: 24px;
+  line-height: 30px;
+  letter-spacing: 0px;
+  font-weight: 600;
+}
+
+.text-title-lg {
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  font-weight: 700;
+}
+
+.text-title-md {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+  font-weight: 700;
+}
+
+.text-body-lg {
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  font-weight: 400;
+}
+
+.text-body-md {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.1px;
+  font-weight: 400;
+}
+
+.text-body-sm {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.15px;
+  font-weight: 400;
+}
+
+.text-label-lg {
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.25px;
+  font-weight: 700;
+}
+
+.text-label-md {
+  font-size: 13px;
+  line-height: 18px;
+  letter-spacing: 0.4px;
+  font-weight: 700;
+}
+
+.text-label-sm {
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+.text-mono-md {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  font-weight: 500;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1;
+}
+
+/* Animations */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(1deg); }
+}
+
+@keyframes floatReverse {
+  0%, 100% { transform: translateY(0px) rotate(-3deg); }
+  50% { transform: translateY(8px) rotate(-1deg); }
+}
+
+@keyframes shimmerPulse {
+  0%, 100% { opacity: 0.45; transform: scale(1); }
+  50% { opacity: 0.9; transform: scale(1.12); }
+}
+
+@keyframes floatBalloon {
+  0%, 100% { transform: translateY(0px) rotate(-2deg); }
+  50% { transform: translateY(-14px) rotate(2deg); }
+}
+
+@keyframes candleFlicker {
+  0%, 100% { transform: scaleY(1) scaleX(1); opacity: 0.95; }
+  50% { transform: scaleY(1.12) scaleX(0.92); opacity: 1; }
+}
+
+@keyframes confettiDrift {
+  0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.65; }
+  50% { transform: translateY(10px) rotate(18deg); opacity: 1; }
+}
+
+@keyframes snowFall {
+  0%, 100% { transform: translateY(0px) translateX(0px); opacity: 0.45; }
+  50% { transform: translateY(14px) translateX(6px); opacity: 0.95; }
+}
+
+@keyframes ornamentGlow {
+  0%, 100% { opacity: 0.7; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.08); }
+}
+
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0.4; transform: scale(0.95); }
+  50% { opacity: 1; transform: scale(1.15); }
+}
+
+@keyframes fireworkBurst {
+  0%, 100% { opacity: 0.35; transform: scale(0.9); }
+  50% { opacity: 0.9; transform: scale(1.12); }
+}
+
+@keyframes petalFloat {
+  0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.65; }
+  50% { transform: translateY(12px) rotate(20deg); opacity: 1; }
+}
+
+@keyframes heartPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+@keyframes celebrationPulse {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.06); opacity: 1; }
+}
+
+@keyframes smokeRise {
+  0% { transform: translateY(0px) translateX(0px) scale(0.6); opacity: 0.75; }
+  50% { transform: translateY(-22px) translateX(6px) scale(1.1); opacity: 0.45; }
+  100% { transform: translateY(-44px) translateX(-4px) scale(1.45); opacity: 0; }
+}
+
+@keyframes characterDance {
+  0%, 100% { transform: translateY(0px) rotate(-2deg); }
+  25% { transform: translateY(-10px) rotate(2deg); }
+  50% { transform: translateY(0px) rotate(3deg); }
+  75% { transform: translateY(-8px) rotate(-2deg); }
+}
+
+@keyframes characterWave {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(18deg); }
+}
+
+@keyframes letterSlideUp {
+  0% { transform: translateY(28px) scale(0.96); opacity: 0; }
+  100% { transform: translateY(0px) scale(1); opacity: 1; }
+}
+
+.font-handwriting {
+  font-family: "Dancing Script", "Cormorant Garamond", Georgia, cursive;
+}
+
+.animate-float-slow { animation: floatSlow 6s ease-in-out infinite; }
+.animate-float-reverse { animation: floatReverse 7s ease-in-out infinite; }
+.animate-shimmer { animation: shimmerPulse 4s ease-in-out infinite; }
+.animate-balloon { animation: floatBalloon 6.5s ease-in-out infinite; }
+.animate-flame { animation: candleFlicker 1.2s ease-in-out infinite; }
+.animate-confetti { animation: confettiDrift 4.5s ease-in-out infinite; }
+.animate-snow { animation: snowFall 5.5s ease-in-out infinite; }
+.animate-ornament { animation: ornamentGlow 3.2s ease-in-out infinite; }
+.animate-star { animation: starTwinkle 3.5s ease-in-out infinite; }
+.animate-firework { animation: fireworkBurst 4.5s ease-in-out infinite; }
+.animate-petal { animation: petalFloat 6s ease-in-out infinite; }
+.animate-heart { animation: heartPulse 3.5s ease-in-out infinite; }
+.animate-celebration { animation: celebrationPulse 3.6s ease-in-out infinite; }
+.animate-smoke { animation: smokeRise 1.9s ease-out forwards; }
+.animate-dance { animation: characterDance 1.6s ease-in-out infinite; }
+.animate-wave { animation: characterWave 1.1s ease-in-out infinite; }
+.animate-letter-open { animation: letterSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-float-reverse,
+  .animate-shimmer,
+  .animate-balloon,
+  .animate-flame,
+  .animate-confetti,
+  .animate-snow,
+  .animate-ornament,
+  .animate-star,
+  .animate-firework,
+  .animate-petal,
+  .animate-heart,
+  .animate-celebration,
+  .animate-smoke,
+  .animate-dance,
+  .animate-wave,
+  .animate-letter-open {
+    animation: none;
+  }
+}

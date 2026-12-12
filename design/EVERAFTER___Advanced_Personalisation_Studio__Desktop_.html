@@ -1,0 +1,922 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Personalisation Studio — EVERAFTER</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e9302da332392ba9===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'champagne-gold': '#C9A461',
+        'champagne-tint': '#FFEED7',
+        'rose-pink': '#D96B8A',
+        'deep-plum': '#4A1942',
+        'warm-ivory': '#FDF9F6',
+        'soft-lavender': '#F3ECF9',
+        'blush-pink': '#FBE8EE',
+        'ruby-red': '#9E1B32',
+        'emerald-deep': '#0F2922',
+        'midnight-blue': '#0D1528',
+        'burgundy-deep': '#3B1020',
+        'light-primary': '#31032C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A1942',
+        'light-on-primary-container': '#FFECF6',
+        'light-secondary': '#9E3C5B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD9E0',
+        'light-on-secondary-container': '#3F0019',
+        'light-tertiary': '#5D4206',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEED7',
+        'light-on-tertiary-container': '#271900',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F6',
+        'light-on-background': '#1C1B1A',
+        'light-surface': '#FDF9F6',
+        'light-surface-dim': '#DDD9D6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3F0',
+        'light-surface-container': '#F1EDEA',
+        'light-surface-container-high': '#EBE7E4',
+        'light-surface-container-highest': '#E5E2DF',
+        'light-on-surface': '#1C1B1A',
+        'light-surface-variant': '#EFDEE7',
+        'light-on-surface-variant': '#4F434B',
+        'light-outline': '#81737B',
+        'light-outline-variant': '#D3C2CB',
+        'light-inverse-surface': '#31302F',
+        'light-inverse-on-surface': '#F4F0ED',
+        'light-inverse-primary': '#F6B1E3',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#F6B1E3',
+        'dark-on-primary': '#4F1D46',
+        'dark-primary-container': '#4A1942',
+        'dark-on-primary-container': '#FFECF6',
+        'dark-secondary': '#FFB1C3',
+        'dark-on-secondary': '#610B2D',
+        'dark-secondary-container': '#7F2443',
+        'dark-on-secondary-container': '#FFD9E0',
+        'dark-tertiary': '#E8C17B',
+        'dark-on-tertiary': '#412D00',
+        'dark-tertiary-container': '#3C2900',
+        'dark-on-tertiary-container': '#FFEED7',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#141312',
+        'dark-on-background': '#E5E2DF',
+        'dark-surface': '#141312',
+        'dark-surface-dim': '#141312',
+        'dark-surface-bright': '#3A3937',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1C1B1A',
+        'dark-surface-container': '#201F1E',
+        'dark-surface-container-high': '#2B2A28',
+        'dark-surface-container-highest': '#353533',
+        'dark-on-surface': '#E5E2DF',
+        'dark-surface-variant': '#4F434B',
+        'dark-on-surface-variant': '#D3C2CB',
+        'dark-outline': '#9B8D95',
+        'dark-outline-variant': '#4F434B',
+        'dark-inverse-surface': '#E5E2DF',
+        'dark-inverse-on-surface': '#31302F',
+        'dark-inverse-primary': '#834B77',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"PT Sans"', 'sans-serif'],
+        'body': ['"PT Sans"', 'sans-serif'],
+        'label': ['"PT Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['56px', { lineHeight: '62px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-lift': '320ms',
+        'surface-enter': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-lift': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-lift': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&amp;family=PT+Sans:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background antialiased selection:bg-soft-lavender selection:text-light-primary">
+  <div class="min-h-screen relative overflow-x-hidden bg-gradient-to-b from-warm-ivory via-soft-lavender/45 to-warm-ivory flex flex-col justify-between">
+
+    <!-- STUDIO HEADER -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-warm-ivory/85 border-b border-light-outline-variant/40">
+      <div class="max-w-7xl mx-auto px-8 py-4 flex items-center justify-between gap-6">
+        <div class="flex items-center gap-4">
+          <a href="../everafter-templates-desktop/EverafterTemplatesDesktop.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-md">Templates</span>
+          </a>
+          <span class="text-light-outline-variant" aria-hidden="true">|</span>
+          <a href="../everafter-home-desktop/EverafterHomepageDesktop.html" class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-champagne-gold text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">featured_seasonal_and_gifts</span>
+            <span class="font-display text-headline-sm tracking-widest text-light-primary" data-design-text-token="headline-sm">EVERAFTER</span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-2 px-4 py-1.5 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant/50">
+          <span class="material-symbols-outlined text-champagne-gold text-body-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+          <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Advanced Personalisation Studio</span>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">everafter.gift/claire-30</span>
+          <span id="header-draft-status" class="px-3 py-1 rounded-full bg-soft-lavender text-light-primary font-label text-label-sm" data-design-text-token="label-sm">Draft Ready</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- STUDIO INTRO BANNER -->
+    <section class="max-w-7xl w-full mx-auto px-8 pt-10 pb-2">
+      <div class="flex items-end justify-between gap-8 border-b border-light-outline-variant/40 pb-6">
+        <div class="flex flex-col gap-2 max-w-2xl">
+          <span class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">Step 3 · Customise Your Digital Keepsake</span>
+          <h1 class="font-display text-display-md text-light-primary text-balance" data-design-text-token="display-md">Make This Gift Uniquely Yours.</h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant" data-design-text-token="body-lg">
+            Craft every personal note, memory, colour palette, and melody—your gift website updates live as you design.
+          </p>
+        </div>
+        <div class="flex items-center gap-3 px-4 py-2.5 rounded-2xl bg-light-surface-container-lowest/85 border border-light-outline-variant/50 shadow-sm shrink-0">
+          <span class="material-symbols-outlined text-champagne-gold text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">celebration</span>
+          <div class="flex flex-col">
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Velvet Candlelight 30th</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Birthday · The Gift Box Reveal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TWO-COLUMN EDITING INTERFACE -->
+    <main class="max-w-7xl w-full mx-auto px-8 py-8 grid grid-cols-12 gap-8 items-start">
+
+      <!-- LEFT SIDE: CUSTOMISATION PANEL -->
+      <section aria-label="Customisation Panel" class="col-span-6 flex flex-col gap-6">
+
+        <!-- 1. PERSONAL INFORMATION -->
+        <div class="rounded-2xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 p-7 shadow-lg flex flex-col gap-5">
+          <div class="flex items-center justify-between border-b border-light-outline-variant/40 pb-3.5">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-soft-lavender flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_heart</span>
+              </div>
+              <h2 class="font-display text-headline-sm text-light-primary" data-design-text-token="headline-sm">Personal Information</h2>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Section 1 of 5</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div class="flex flex-col gap-1.5">
+              <label for="input-recipient" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Recipient Name</label>
+              <input id="input-recipient" type="text" value="Claire Bennett" class="w-full rounded-xl bg-warm-ivory/90 border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="input-sender" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Sender Name</label>
+              <input id="input-sender" type="text" value="Maya Lin" class="w-full rounded-xl bg-warm-ivory/90 border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="input-relationship" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Relationship</label>
+              <select id="input-relationship" class="w-full rounded-xl bg-warm-ivory/90 border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="Best Friend" selected>Best Friend</option>
+                <option value="Partner">Partner</option>
+                <option value="Sister">Sister</option>
+                <option value="Mother">Mother</option>
+                <option value="Husband">Husband</option>
+                <option value="Wife">Wife</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="input-date" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Special Date</label>
+              <input id="input-date" type="date" value="2026-10-14" class="w-full rounded-xl bg-warm-ivory/90 border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. MESSAGES -->
+        <div class="rounded-2xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 p-7 shadow-lg flex flex-col gap-5">
+          <div class="flex items-center justify-between border-b border-light-outline-variant/40 pb-3.5">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-blush-pink flex items-center justify-center text-light-secondary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+              </div>
+              <h2 class="font-display text-headline-sm text-light-primary" data-design-text-token="headline-sm">Messages</h2>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Section 2 of 5</span>
+          </div>
+
+          <div class="flex flex-col gap-4">
+            <div class="flex flex-col gap-1.5">
+              <label for="input-greeting" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Greeting Headline</label>
+              <input id="input-greeting" type="text" value="Happy 30th Birthday, Claire" class="w-full rounded-xl bg-warm-ivory/90 border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="input-letter" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Personalised Letter</label>
+              <textarea id="input-letter" rows="4" class="w-full rounded-xl bg-warm-ivory/90 border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">Thirty luminous years of kindness, laughter, and unforgettable adventures. From late-night tea in tiny apartments to watching the sun rise over Montmartre, thank you for making every ordinary day feel extraordinary.</textarea>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="input-extra-msg" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Additional Message or Toast</label>
+              <input id="input-extra-msg" type="text" value="Here is to thirty more years of spontaneous dinners and fearless dreams." class="w-full rounded-xl bg-warm-ivory/90 border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="input-closing" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Closing Message</label>
+              <input id="input-closing" type="text" value="With all my love, Maya Lin" class="w-full rounded-xl bg-warm-ivory/90 border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. MEMORIES -->
+        <div class="rounded-2xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 p-7 shadow-lg flex flex-col gap-5">
+          <div class="flex items-center justify-between border-b border-light-outline-variant/40 pb-3.5">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-champagne-tint flex items-center justify-center text-light-tertiary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_library</span>
+              </div>
+              <h2 class="font-display text-headline-sm text-light-primary" data-design-text-token="headline-sm">Memories</h2>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Section 3 of 5</span>
+          </div>
+
+          <!-- Upload Photographs & Videos -->
+          <div class="grid grid-cols-2 gap-3.5">
+            <div class="rounded-2xl border-2 border-dashed border-light-outline-variant bg-soft-lavender/35 p-4 flex flex-col items-start gap-2.5">
+              <div class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">add_photo_alternate</span>
+                <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Upload Photographs</span>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">JPG or PNG · Up to 12 photos</span>
+              <button type="button" id="add-photo-btn" class="px-4 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-primary hover:bg-soft-lavender transition-colors">
+                <span data-design-text-token="label-sm">+ Add Photo</span>
+              </button>
+            </div>
+
+            <div class="rounded-2xl border-2 border-dashed border-light-outline-variant bg-blush-pink/35 p-4 flex flex-col items-start gap-2.5">
+              <div class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">videocam</span>
+                <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Upload Videos</span>
+              </div>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">MP4 or MOV · 1 clip attached</span>
+              <button type="button" id="toggle-video-btn" class="px-4 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-primary hover:bg-blush-pink/60 transition-colors">
+                <span data-design-text-token="label-sm">birthday_toast.mp4 (0:24)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Arrange Photographs & Add Captions -->
+          <div class="flex flex-col gap-2.5">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Arrange Photographs &amp; Add Captions</span>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Use arrows to reorder</span>
+            </div>
+
+            <div id="photo-list" class="flex flex-col gap-3">
+              <!-- Memory Row 1 -->
+              <div class="memory-row rounded-xl bg-warm-ivory/90 border border-light-outline-variant/60 p-3 flex items-center gap-3" data-img="../../images/memory_photo_1.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHNGe5hx2aNw-jxLg74ANW7b47WXKOzSnxkxUaYbg_-6nA7BC-t7nfJ9XMGw2espa3dcyfxaqkfqSP2J1jMw7ycYPLdjA9tG1qa1_OI8UkVSsRGsGjMDiVpXJV5DYRIXX4p8QZoK4VB0rItY-Mw6T2xXna8mtA1cVdWc9YfgFhg5ZgzZvjID7yL_sCw7Wxr2qH_ytE_xtDXEiPsMbt1IC7LQnNVzmLmZoVEXv1HM_QK7XK4u3WQjU" alt="Rooftop birthday dinner" class="w-16 h-16 object-cover rounded-lg shrink-0" data-stitch-original-src="7f15c916cfa90216===../../images/memory_photo_1.jpg">
+                <div class="flex-1 flex flex-col gap-1">
+                  <label class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Caption</label>
+                  <input type="text" value="Golden hour on the rooftop, Lisbon" class="caption-input w-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/70 px-3 py-1.5 font-body text-body-sm text-light-on-surface">
+                </div>
+                <div class="flex flex-col gap-1 shrink-0">
+                  <button type="button" aria-label="Move photo up" class="move-up-btn w-7 h-7 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary hover:bg-soft-lavender">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">keyboard_arrow_up</span>
+                  </button>
+                  <button type="button" aria-label="Move photo down" class="move-down-btn w-7 h-7 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary hover:bg-soft-lavender">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">keyboard_arrow_down</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Memory Row 2 -->
+              <div class="memory-row rounded-xl bg-warm-ivory/90 border border-light-outline-variant/60 p-3 flex items-center gap-3" data-img="../../images/birthday_memory_1.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKaj1CTE00P2CCmMv1lM8o-RE16NbGZzk_4ofCL7EF8_Bov6FfWofsC2TQd63fUrBV2mFaH_irMjwEugMSqy71Dgdssk2UvWW_lm2PqZCminelCA7gTHmITL4PrxsbXpDR7x0BkJLjmDU_HzrlNIX_FUziEe9jg5x0bb4IyJsGbby13sWH1mLSs74QoN9Z2jnnOlQks89HfVBHdOMUyaPYZcx7bSRz4D6AILTO28F-yKq6A_fqu21CpqB_" alt="Morning coffee in Montmartre" class="w-16 h-16 object-cover rounded-lg shrink-0" data-stitch-original-src="2927ac530196ef7d===../../images/birthday_memory_1.jpg">
+                <div class="flex-1 flex flex-col gap-1">
+                  <label class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Caption</label>
+                  <input type="text" value="Morning pastries in Montmartre" class="caption-input w-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/70 px-3 py-1.5 font-body text-body-sm text-light-on-surface">
+                </div>
+                <div class="flex flex-col gap-1 shrink-0">
+                  <button type="button" aria-label="Move photo up" class="move-up-btn w-7 h-7 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary hover:bg-soft-lavender">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">keyboard_arrow_up</span>
+                  </button>
+                  <button type="button" aria-label="Move photo down" class="move-down-btn w-7 h-7 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary hover:bg-soft-lavender">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">keyboard_arrow_down</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Memory Row 3 -->
+              <div class="memory-row rounded-xl bg-warm-ivory/90 border border-light-outline-variant/60 p-3 flex items-center gap-3" data-img="../../images/memory_photo_2.jpg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAJ20Z1wpPFdoGsUi2L_nIPI44_a7R0pztjo0hjTEXU7tEnqqQ4SLer9V8GH1m0N7PtGjAHkW0kjvB1cQDTjltBpETH6oXDWbIr8EZ47dbiaaZjQ1dnOdOCE4rNZidVqOLO6x6EB1lMZ3BjJiCQqCeIbeizzUGi4NiwfQcMLeRb0GN34oWq_H2TnMp3ikD48ah3UgT205GvDadMYgwV9urXpqm8rW0qSKyePdpe1fvbeTI3lHYM29J" alt="Sparklers by the lake" class="w-16 h-16 object-cover rounded-lg shrink-0" data-stitch-original-src="dce33e996ccdf085===../../images/memory_photo_2.jpg">
+                <div class="flex-1 flex flex-col gap-1">
+                  <label class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Caption</label>
+                  <input type="text" value="Midnight sparklers by the lake" class="caption-input w-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant/70 px-3 py-1.5 font-body text-body-sm text-light-on-surface">
+                </div>
+                <div class="flex flex-col gap-1 shrink-0">
+                  <button type="button" aria-label="Move photo up" class="move-up-btn w-7 h-7 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary hover:bg-soft-lavender">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">keyboard_arrow_up</span>
+                  </button>
+                  <button type="button" aria-label="Move photo down" class="move-down-btn w-7 h-7 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary hover:bg-soft-lavender">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">keyboard_arrow_down</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. APPEARANCE -->
+        <div class="rounded-2xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 p-7 shadow-lg flex flex-col gap-5">
+          <div class="flex items-center justify-between border-b border-light-outline-variant/40 pb-3.5">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-soft-lavender flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">palette</span>
+              </div>
+              <h2 class="font-display text-headline-sm text-light-primary" data-design-text-token="headline-sm">Appearance</h2>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Section 4 of 5</span>
+          </div>
+
+          <!-- Theme Colours -->
+          <div class="flex flex-col gap-2.5">
+            <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Theme Colours</span>
+            <div class="grid grid-cols-4 gap-3">
+              <button type="button" data-theme="blush" aria-pressed="true" class="theme-btn rounded-xl p-3 border-2 border-light-primary bg-blush-pink/60 flex flex-col items-center gap-1.5">
+                <span class="w-6 h-6 rounded-full bg-rose-pink border border-light-surface-bright"></span>
+                <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Blush Rose</span>
+              </button>
+              <button type="button" data-theme="midnight" aria-pressed="false" class="theme-btn rounded-xl p-3 border border-light-outline-variant bg-warm-ivory/90 flex flex-col items-center gap-1.5">
+                <span class="w-6 h-6 rounded-full bg-midnight-blue border border-champagne-gold"></span>
+                <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Midnight Gold</span>
+              </button>
+              <button type="button" data-theme="emerald" aria-pressed="false" class="theme-btn rounded-xl p-3 border border-light-outline-variant bg-warm-ivory/90 flex flex-col items-center gap-1.5">
+                <span class="w-6 h-6 rounded-full bg-emerald-deep border border-champagne-gold"></span>
+                <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Emerald</span>
+              </button>
+              <button type="button" data-theme="burgundy" aria-pressed="false" class="theme-btn rounded-xl p-3 border border-light-outline-variant bg-warm-ivory/90 flex flex-col items-center gap-1.5">
+                <span class="w-6 h-6 rounded-full bg-burgundy-deep border border-blush-pink"></span>
+                <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Burgundy</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Background Style -->
+          <div class="flex flex-col gap-2.5">
+            <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Background</span>
+            <div class="grid grid-cols-3 gap-3">
+              <button type="button" data-bg="silk" class="js-bg-option px-4 py-2.5 rounded-xl border-2 border-light-primary bg-soft-lavender/60 font-label text-label-sm text-light-primary">
+                <span data-design-text-token="label-sm">Silk Gradient</span>
+              </button>
+              <button type="button" data-bg="starlight" class="js-bg-option px-4 py-2.5 rounded-xl border border-light-outline-variant bg-warm-ivory/90 font-label text-label-sm text-light-on-surface-variant">
+                <span data-design-text-token="label-sm">Starlight Glow</span>
+              </button>
+              <button type="button" data-bg="parchment" class="js-bg-option px-4 py-2.5 rounded-xl border border-light-outline-variant bg-warm-ivory/90 font-label text-label-sm text-light-on-surface-variant">
+                <span data-design-text-token="label-sm">Warm Ivory</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Typography -->
+          <div class="flex flex-col gap-2.5">
+            <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Typography</span>
+            <div class="grid grid-cols-3 gap-3">
+              <button type="button" data-typo="serif" class="typo-btn px-4 py-2.5 rounded-xl border-2 border-light-primary bg-soft-lavender/60 font-display text-title-md text-light-primary">
+                <span>Editorial Serif</span>
+              </button>
+              <button type="button" data-typo="sans" class="typo-btn px-4 py-2.5 rounded-xl border border-light-outline-variant bg-warm-ivory/90 font-body text-body-md text-light-on-surface-variant">
+                <span>Modern Sans</span>
+              </button>
+              <button type="button" data-typo="italic" class="typo-btn px-4 py-2.5 rounded-xl border border-light-outline-variant bg-warm-ivory/90 font-display italic text-title-md text-light-on-surface-variant">
+                <span>Poetic Italic</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Animation Style -->
+          <div class="flex flex-col gap-2.5">
+            <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Animation Style</span>
+            <div class="flex flex-wrap gap-2.5">
+              <button type="button" data-anim="Floating Balloons &amp; Confetti" class="anim-chip px-4 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" aria-pressed="true">
+                <span data-design-text-token="label-sm">Floating Balloons &amp; Confetti</span>
+              </button>
+              <button type="button" data-anim="Golden Sparkles" class="anim-chip px-4 py-2 rounded-full bg-warm-ivory border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm" aria-pressed="false">
+                <span data-design-text-token="label-sm">Golden Sparkles</span>
+              </button>
+              <button type="button" data-anim="Soft Snowfall" class="anim-chip px-4 py-2 rounded-full bg-warm-ivory border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm" aria-pressed="false">
+                <span data-design-text-token="label-sm">Soft Snowfall</span>
+              </button>
+              <button type="button" data-anim="Rose Petals" class="anim-chip px-4 py-2 rounded-full bg-warm-ivory border border-light-outline-variant text-light-on-surface-variant font-label text-label-sm" aria-pressed="false">
+                <span data-design-text-token="label-sm">Rose Petals</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. MUSIC -->
+        <div class="rounded-2xl bg-light-surface-container-lowest/85 backdrop-blur-md border border-light-outline-variant/60 p-7 shadow-lg flex flex-col gap-5">
+          <div class="flex items-center justify-between border-b border-light-outline-variant/40 pb-3.5">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-champagne-tint flex items-center justify-center text-light-tertiary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">music_note</span>
+              </div>
+              <h2 class="font-display text-headline-sm text-light-primary" data-design-text-token="headline-sm">Music</h2>
+            </div>
+            <!-- Enable or Disable Music Toggle -->
+            <button type="button" id="music-toggle-btn" aria-pressed="true" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">volume_up</span>
+              <span id="music-toggle-label" data-design-text-token="label-sm">Music Enabled</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-3 gap-3">
+            <button type="button" class="music-btn rounded-xl px-4 py-3 border-2 border-light-primary bg-soft-lavender/60 flex flex-col gap-1 text-left" data-song="Golden Hour Piano">
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Golden Hour Piano</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Warm · 2:45</span>
+            </button>
+            <button type="button" class="music-btn rounded-xl px-4 py-3 border border-light-outline-variant bg-warm-ivory/90 flex flex-col gap-1 text-left" data-song="La Vie En Rose">
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">La Vie En Rose</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Romantic · 3:12</span>
+            </button>
+            <button type="button" class="music-btn rounded-xl px-4 py-3 border border-light-outline-variant bg-warm-ivory/90 flex flex-col gap-1 text-left" data-song="Winter Nocturne">
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Winter Nocturne</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Dreamy · 2:58</span>
+            </button>
+          </div>
+
+          <!-- Preview Music Bar -->
+          <div class="rounded-xl bg-warm-ivory/90 border border-light-outline-variant/60 px-4 py-3 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <button type="button" id="preview-music-btn" class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shadow-sm">
+                <span id="preview-music-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+              </button>
+              <div class="flex flex-col">
+                <span id="preview-music-title" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Preview: Golden Hour Piano</span>
+                <span id="preview-music-state" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Click to listen to soundtrack</span>
+              </div>
+            </div>
+            <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">02:45</span>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- RIGHT SIDE: LIVE PREVIEW -->
+      <aside aria-label="Live Gift Website Preview" class="col-span-6 sticky top-24 flex flex-col gap-4">
+        <div class="flex items-center justify-between px-2">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-rose-pink"></span>
+            <span class="font-label text-label-md text-light-primary" data-design-text-token="label-md">Live Gift Website Preview</span>
+          </div>
+          <span id="preview-anim-badge" class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Animation: Floating Balloons &amp; Confetti</span>
+        </div>
+
+        <!-- Realistic Preview Browser Window -->
+        <div class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-2xl overflow-hidden flex flex-col">
+          <!-- Browser Chrome -->
+          <div class="bg-warm-ivory/95 border-b border-light-outline-variant/50 px-5 py-3 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-rose-pink/70"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-champagne-gold/80"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-light-outline-variant"></span>
+            </div>
+            <div class="px-4 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/50">
+              <span class="font-mono text-mono-md text-light-on-surface-variant" data-design-text-token="mono-md">everafter.gift/claire-30</span>
+            </div>
+            <span id="preview-music-badge" class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">♪ Golden Hour Piano</span>
+          </div>
+
+          <!-- Live Website Canvas -->
+          <div id="preview-canvas" class="bg-gradient-to-b from-blush-pink via-champagne-tint/55 to-soft-lavender p-6 flex flex-col gap-5 transition-colors duration-surface-enter">
+            <!-- Top Meta Pill -->
+            <div class="flex items-center justify-between">
+              <span id="preview-relationship-pill" class="px-3.5 py-1 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant/40 font-label text-label-sm text-light-primary" data-design-text-token="label-sm">For My Best Friend</span>
+              <span id="preview-date" class="px-3.5 py-1 rounded-full bg-light-surface-container-lowest/90 font-mono text-mono-md text-light-secondary" data-design-text-token="mono-md">2026-10-14</span>
+            </div>
+
+            <!-- 3D Gift Artwork -->
+            <div class="rounded-xl overflow-hidden shadow-lg border border-light-surface-bright bg-light-surface-container-lowest relative">
+              <img id="preview-hero-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCmm-6UmWRH1B3bsX4Yk1kLvT018WkvOZyqZWTscsk3P5oHLOAByoBpBnZPt7AsRd-sqWm0vwU1YFL1tfgRba1SfJjo61vLwHrfanjMVQ2OzorzbZuAmPHGA86QRfmHBL-FLq7U-mSWFbTClE_3HuxWTXSPl2nOJ7X7WIdlIUjTfuzquFCeFl45-3s0XHez7vz_t1azBap6YKoRgcBYYkGQhdFq8sx3z9TnwvczpHXAiTMBrtQ5EoDmtsEY" alt="Live 3D gift website artwork" class="w-full h-56 object-cover" data-stitch-original-src="b623bfbde4b0335f===../../images/occasion_birthday.jpg">
+            </div>
+
+            <!-- Greeting & Letter Card -->
+            <div class="rounded-2xl bg-light-surface-container-lowest/95 backdrop-blur-md border border-light-outline-variant/40 p-6 shadow-md flex flex-col gap-3">
+              <span id="preview-recipient-sub" class="font-label text-label-sm text-light-secondary uppercase tracking-wider" data-design-text-token="label-sm">For Claire Bennett</span>
+              <h2 id="preview-greeting" class="font-display text-headline-lg text-light-primary text-balance" data-design-text-token="headline-lg">
+                Happy 30th Birthday, Claire
+              </h2>
+              <p id="preview-letter" class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+                Thirty luminous years of kindness, laughter, and unforgettable adventures. From late-night tea in tiny apartments to watching the sun rise over Montmartre, thank you for making every ordinary day feel extraordinary.
+              </p>
+              <div class="rounded-xl bg-soft-lavender/45 border border-light-outline-variant/40 px-4 py-3">
+                <p id="preview-extra-msg" class="font-body text-body-sm italic text-light-primary" data-design-text-token="body-sm">
+                  &#34;Here is to thirty more years of spontaneous dinners and fearless dreams.&#34;
+                </p>
+              </div>
+              <span id="preview-closing" class="font-display italic text-headline-sm text-light-secondary pt-2 border-t border-light-outline-variant/30" data-design-text-token="headline-sm">
+                With all my love, Maya Lin
+              </span>
+            </div>
+
+            <!-- Live Photo & Video Memories -->
+            <div class="rounded-2xl bg-light-surface-container-lowest/90 border border-light-outline-variant/40 p-5 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Curated Memories (3 Photos · 1 Video)</span>
+                <span id="preview-video-pill" class="inline-flex items-center gap-1 font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">play_circle</span>
+                  <span>Toast Video</span>
+                </span>
+              </div>
+              <div id="preview-photo-grid" class="grid grid-cols-3 gap-3">
+                <div class="flex flex-col gap-1.5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHNGe5hx2aNw-jxLg74ANW7b47WXKOzSnxkxUaYbg_-6nA7BC-t7nfJ9XMGw2espa3dcyfxaqkfqSP2J1jMw7ycYPLdjA9tG1qa1_OI8UkVSsRGsGjMDiVpXJV5DYRIXX4p8QZoK4VB0rItY-Mw6T2xXna8mtA1cVdWc9YfgFhg5ZgzZvjID7yL_sCw7Wxr2qH_ytE_xtDXEiPsMbt1IC7LQnNVzmLmZoVEXv1HM_QK7XK4u3WQjU" alt="Memory 1 preview" class="w-full h-24 object-cover rounded-xl border border-light-surface-bright shadow-sm" data-stitch-original-src="7f15c916cfa90216===../../images/memory_photo_1.jpg">
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Golden hour on the rooftop, Lisbon</span>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDKaj1CTE00P2CCmMv1lM8o-RE16NbGZzk_4ofCL7EF8_Bov6FfWofsC2TQd63fUrBV2mFaH_irMjwEugMSqy71Dgdssk2UvWW_lm2PqZCminelCA7gTHmITL4PrxsbXpDR7x0BkJLjmDU_HzrlNIX_FUziEe9jg5x0bb4IyJsGbby13sWH1mLSs74QoN9Z2jnnOlQks89HfVBHdOMUyaPYZcx7bSRz4D6AILTO28F-yKq6A_fqu21CpqB_" alt="Memory 2 preview" class="w-full h-24 object-cover rounded-xl border border-light-surface-bright shadow-sm" data-stitch-original-src="2927ac530196ef7d===../../images/birthday_memory_1.jpg">
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Morning pastries in Montmartre</span>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBAJ20Z1wpPFdoGsUi2L_nIPI44_a7R0pztjo0hjTEXU7tEnqqQ4SLer9V8GH1m0N7PtGjAHkW0kjvB1cQDTjltBpETH6oXDWbIr8EZ47dbiaaZjQ1dnOdOCE4rNZidVqOLO6x6EB1lMZ3BjJiCQqCeIbeizzUGi4NiwfQcMLeRb0GN34oWq_H2TnMp3ikD48ah3UgT205GvDadMYgwV9urXpqm8rW0qSKyePdpe1fvbeTI3lHYM29J" alt="Memory 3 preview" class="w-full h-24 object-cover rounded-xl border border-light-surface-bright shadow-sm" data-stitch-original-src="dce33e996ccdf085===../../images/memory_photo_2.jpg">
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Midnight sparklers by the lake</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+    </main>
+
+    <!-- BOTTOM ACTIONS BAR -->
+    <footer class="sticky bottom-0 z-40 backdrop-blur-md bg-warm-ivory/90 border-t border-light-outline-variant/50">
+      <div class="max-w-7xl mx-auto px-8 py-4 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <button id="save-draft-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary font-label text-label-md hover:bg-soft-lavender transition-colors">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">bookmark</span>
+            <span id="save-draft-text" data-design-text-token="label-md">Save Draft</span>
+          </button>
+
+          <a href="../everafter-free-preview-desktop/EverafterFreePreviewDesktop.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary font-label text-label-md hover:bg-soft-lavender transition-colors">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+            <span data-design-text-token="label-md">Preview Gift</span>
+          </a>
+        </div>
+
+        <a href="../everafter-free-preview-desktop/EverafterFreePreviewDesktop.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-2 px-8 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-md shadow-lg transition-transform duration-state-change hover:-translate-y-0.5 hover:bg-light-primary-container">
+          <span data-design-text-token="label-md">Continue</span>
+          <span class="material-symbols-outlined text-body-md text-champagne-gold" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-script="b623bfbde4b0335f===../../images/occasion_birthday.jpg|||ad6e80ee1764bf55===../../images/occasion_newyear.jpg|||c3143b780223293b===../../images/occasion_christmas.jpg|||822b0612cedf1421===../../images/occasion_anniversary.jpg">
+    (function () {
+      var recipientIn = document.getElementById('input-recipient');
+      var senderIn = document.getElementById('input-sender');
+      var relIn = document.getElementById('input-relationship');
+      var dateIn = document.getElementById('input-date');
+      var greetingIn = document.getElementById('input-greeting');
+      var letterIn = document.getElementById('input-letter');
+      var extraIn = document.getElementById('input-extra-msg');
+      var closingIn = document.getElementById('input-closing');
+
+      var prevRecipientSub = document.getElementById('preview-recipient-sub');
+      var prevRelPill = document.getElementById('preview-relationship-pill');
+      var prevDate = document.getElementById('preview-date');
+      var prevGreeting = document.getElementById('preview-greeting');
+      var prevLetter = document.getElementById('preview-letter');
+      var prevExtra = document.getElementById('preview-extra-msg');
+      var prevClosing = document.getElementById('preview-closing');
+
+      if (recipientIn && prevRecipientSub) {
+        recipientIn.addEventListener('input', function () {
+          prevRecipientSub.textContent = 'For ' + (recipientIn.value.trim() || 'Someone Special');
+        });
+      }
+      if (relIn && prevRelPill) {
+        relIn.addEventListener('change', function () {
+          prevRelPill.textContent = 'For My ' + relIn.value;
+        });
+      }
+      if (dateIn && prevDate) {
+        dateIn.addEventListener('change', function () {
+          prevDate.textContent = dateIn.value || '2026-10-14';
+        });
+      }
+      if (greetingIn && prevGreeting) {
+        greetingIn.addEventListener('input', function () {
+          prevGreeting.textContent = greetingIn.value || 'Happy Celebration';
+        });
+      }
+      if (letterIn && prevLetter) {
+        letterIn.addEventListener('input', function () {
+          prevLetter.textContent = letterIn.value;
+        });
+      }
+      if (extraIn && prevExtra) {
+        extraIn.addEventListener('input', function () {
+          prevExtra.textContent = '"' + extraIn.value + '"';
+        });
+      }
+      if (closingIn && prevClosing) {
+        closingIn.addEventListener('input', function () {
+          prevClosing.textContent = closingIn.value;
+        });
+      }
+      if (senderIn && closingIn && prevClosing) {
+        senderIn.addEventListener('input', function () {
+          var val = 'With all my love, ' + (senderIn.value.trim() || 'You');
+          closingIn.value = val;
+          prevClosing.textContent = val;
+        });
+      }
+
+      // Sync Photo Order & Captions to Live Preview
+      var photoList = document.getElementById('photo-list');
+      var previewPhotoGrid = document.getElementById('preview-photo-grid');
+
+      function syncPhotoPreview() {
+        if (!photoList || !previewPhotoGrid) return;
+        var rows = photoList.querySelectorAll('.memory-row');
+        previewPhotoGrid.innerHTML = '';
+        rows.forEach(function (row) {
+          var src = row.getAttribute('data-img');
+          var cap = row.querySelector('.caption-input').value;
+          var card = document.createElement('div');
+          card.className = 'flex flex-col gap-1.5';
+          card.innerHTML =
+            '<img src="' + src + '" alt="Memory preview" class="w-full h-24 object-cover rounded-xl border border-light-surface-bright shadow-sm">' +
+            '<span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm"></span>';
+          card.querySelector('span').textContent = cap;
+          previewPhotoGrid.appendChild(card);
+        });
+      }
+
+      if (photoList) {
+        photoList.addEventListener('input', function (e) {
+          if (e.target.classList.contains('caption-input')) syncPhotoPreview();
+        });
+        photoList.addEventListener('click', function (e) {
+          var upBtn = e.target.closest('.move-up-btn');
+          var downBtn = e.target.closest('.move-down-btn');
+          var row = e.target.closest('.memory-row');
+          if (!row) return;
+          if (upBtn && row.previousElementSibling) {
+            photoList.insertBefore(row, row.previousElementSibling);
+            syncPhotoPreview();
+          } else if (downBtn && row.nextElementSibling) {
+            photoList.insertBefore(row.nextElementSibling, row);
+            syncPhotoPreview();
+          }
+        });
+      }
+
+      // Appearance: Theme Colours, Background, Typography, Animation
+      var previewCanvas = document.getElementById('preview-canvas');
+      var previewHeroImg = document.getElementById('preview-hero-img');
+      var themeGradients = {
+        blush: { bg: 'from-blush-pink via-champagne-tint/55 to-soft-lavender', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCmm-6UmWRH1B3bsX4Yk1kLvT018WkvOZyqZWTscsk3P5oHLOAByoBpBnZPt7AsRd-sqWm0vwU1YFL1tfgRba1SfJjo61vLwHrfanjMVQ2OzorzbZuAmPHGA86QRfmHBL-FLq7U-mSWFbTClE_3HuxWTXSPl2nOJ7X7WIdlIUjTfuzquFCeFl45-3s0XHez7vz_t1azBap6YKoRgcBYYkGQhdFq8sx3z9TnwvczpHXAiTMBrtQ5EoDmtsEY' },
+        midnight: { bg: 'from-midnight-blue via-dark-surface-container-low to-midnight-blue', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDJKovVgb5mI8rjhWB5BEgCi7JCgmnRTx-7Dz7KnN-RvCpZbSfU1EH9cHy3qFmma0RpiwOSPyP8oj7_idans5qDmgCB8l1djW4TGK58aiWTEzaf_soKdywYzLdtlaMItVpyb7aq_jLL2pYb0ojGknLm58Sk2rikNgTMMMKBXtxS9CvVXzffjz-ZYrBv2UQ4s_JdYBzG48JvQckv73U2XYBhFRsQHGW-oaJB-FFkRNJ9DvhDrG0Lqf7ol-0' },
+        emerald: { bg: 'from-emerald-deep via-emerald-deep to-midnight-blue', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAwoav4K3VcWivcV9z63jqygLuabGNr4aifmKLYx8j9fMkyHIZgVx1i0TWf8xOIO-T9wuMGBC_mANZLS4mlsePY0pDCZZ8nH6Q92Ez89MT16o65espcChOIe0LYwrD4fXNoxUFNGiyinWap5yAfgegg-41PXIHTB3CNiG6xwiaxkJltbT8btLk4fyBQ32PWVAksx2f-ce9wo-Soy53tX941utikQX0zp_pzIxqTS5BnTseRpqW9rU8cbGcrjA' },
+        burgundy: { bg: 'from-burgundy-deep via-light-primary to-blush-pink/30', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAeHo2PS0QCzKKHleRalyh8Ny9eJC3Y2j5OToxdRewDkXJnNn6n4m9Ii0gEqp6jHAQsh2Zv_w96nIy0Dh-qqPhTn7_dd3k3DACE7LgEb7Ksutexd-d-phPA-ofGp3xQ1u6WjQIXRHdo6gPaf3V59E-Xm9GJICEQe5cs3pYOuKpPNqVsO1J7P96MFIuI0GYP4yDIsnlQnVmK5-XYB-fgK5UKcfeqrrTdmvoUoaDhyVYzvQ7R3fMMGYz3hGW_kKLl' }
+      };
+      var activeTheme = 'blush';
+      var activeBg = 'silk';
+
+      function applyCanvasTheme() {
+        if (!previewCanvas) return;
+        var bgClass = themeGradients[activeTheme].bg;
+        if (activeBg === 'parchment') {
+          bgClass = 'from-warm-ivory via-champagne-tint/45 to-warm-ivory';
+        } else if (activeBg === 'starlight') {
+          bgClass = 'from-soft-lavender via-blush-pink/60 to-champagne-tint/50';
+        }
+        previewCanvas.className = 'bg-gradient-to-b ' + bgClass + ' p-6 flex flex-col gap-5 transition-colors duration-surface-enter';
+      }
+
+      document.querySelectorAll('.theme-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeTheme = btn.getAttribute('data-theme');
+          document.querySelectorAll('.theme-btn').forEach(function (b) {
+            var on = b === btn;
+            b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            b.classList.toggle('border-2', on);
+            b.classList.toggle('border-light-primary', on);
+            b.classList.toggle('border-light-outline-variant', !on);
+          });
+          if (previewHeroImg) previewHeroImg.src = themeGradients[activeTheme].img;
+          applyCanvasTheme();
+        });
+      });
+
+      document.querySelectorAll('.js-bg-option').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeBg = btn.getAttribute('data-bg');
+          document.querySelectorAll('.js-bg-option').forEach(function (b) {
+            var on = b === btn;
+            b.classList.toggle('border-2', on);
+            b.classList.toggle('border-light-primary', on);
+            b.classList.toggle('bg-soft-lavender/60', on);
+            b.classList.toggle('text-light-primary', on);
+            b.classList.toggle('border-light-outline-variant', !on);
+            b.classList.toggle('text-light-on-surface-variant', !on);
+          });
+          applyCanvasTheme();
+        });
+      });
+
+      document.querySelectorAll('.typo-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var typo = btn.getAttribute('data-typo');
+          document.querySelectorAll('.typo-btn').forEach(function (b) {
+            var on = b === btn;
+            b.classList.toggle('border-2', on);
+            b.classList.toggle('border-light-primary', on);
+            b.classList.toggle('bg-soft-lavender/60', on);
+            b.classList.toggle('border-light-outline-variant', !on);
+          });
+          if (prevGreeting) {
+            prevGreeting.classList.remove('font-display', 'font-body', 'italic');
+            if (typo === 'sans') prevGreeting.classList.add('font-body');
+            else if (typo === 'italic') prevGreeting.classList.add('font-display', 'italic');
+            else prevGreeting.classList.add('font-display');
+          }
+        });
+      });
+
+      var animBadge = document.getElementById('preview-anim-badge');
+      document.querySelectorAll('.anim-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          document.querySelectorAll('.anim-chip').forEach(function (c) {
+            var on = c === chip;
+            c.setAttribute('aria-pressed', on ? 'true' : 'false');
+            c.classList.toggle('bg-light-primary', on);
+            c.classList.toggle('text-light-on-primary', on);
+            c.classList.toggle('bg-warm-ivory', !on);
+            c.classList.toggle('border', !on);
+            c.classList.toggle('border-light-outline-variant', !on);
+            c.classList.toggle('text-light-on-surface-variant', !on);
+          });
+          if (animBadge) animBadge.textContent = 'Animation: ' + chip.getAttribute('data-anim');
+        });
+      });
+
+      // Music Controls
+      var musicEnabled = true;
+      var currentSong = 'Golden Hour Piano';
+      var isPlaying = false;
+      var musicToggleBtn = document.getElementById('music-toggle-btn');
+      var musicToggleLabel = document.getElementById('music-toggle-label');
+      var previewMusicBadge = document.getElementById('preview-music-badge');
+      var previewMusicTitle = document.getElementById('preview-music-title');
+      var previewMusicState = document.getElementById('preview-music-state');
+      var previewMusicBtn = document.getElementById('preview-music-btn');
+      var previewMusicIcon = document.getElementById('preview-music-icon');
+
+      function updateMusicUI() {
+        if (musicToggleLabel) musicToggleLabel.textContent = musicEnabled ? 'Music Enabled' : 'Music Muted';
+        if (previewMusicBadge) previewMusicBadge.textContent = musicEnabled ? ('♪ ' + currentSong) : '♪ Music Off';
+        if (previewMusicTitle) previewMusicTitle.textContent = 'Preview: ' + currentSong;
+        if (previewMusicIcon) previewMusicIcon.textContent = isPlaying ? 'pause' : 'play_arrow';
+        if (previewMusicState) previewMusicState.textContent = isPlaying ? 'Playing preview sample...' : 'Click to listen to soundtrack';
+      }
+
+      if (musicToggleBtn) {
+        musicToggleBtn.addEventListener('click', function () {
+          musicEnabled = !musicEnabled;
+          if (!musicEnabled) isPlaying = false;
+          musicToggleBtn.setAttribute('aria-pressed', musicEnabled ? 'true' : 'false');
+          musicToggleBtn.classList.toggle('bg-light-primary', musicEnabled);
+          musicToggleBtn.classList.toggle('text-light-on-primary', musicEnabled);
+          musicToggleBtn.classList.toggle('bg-warm-ivory', !musicEnabled);
+          musicToggleBtn.classList.toggle('border', !musicEnabled);
+          musicToggleBtn.classList.toggle('border-light-outline-variant', !musicEnabled);
+          musicToggleBtn.classList.toggle('text-light-on-surface-variant', !musicEnabled);
+          updateMusicUI();
+        });
+      }
+
+      document.querySelectorAll('.music-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          currentSong = btn.getAttribute('data-song');
+          document.querySelectorAll('.music-btn').forEach(function (b) {
+            var on = b === btn;
+            b.classList.toggle('border-2', on);
+            b.classList.toggle('border-light-primary', on);
+            b.classList.toggle('bg-soft-lavender/60', on);
+            b.classList.toggle('border-light-outline-variant', !on);
+            b.classList.toggle('bg-warm-ivory/90', !on);
+          });
+          updateMusicUI();
+        });
+      });
+
+      if (previewMusicBtn) {
+        previewMusicBtn.addEventListener('click', function () {
+          if (!musicEnabled) musicEnabled = true;
+          isPlaying = !isPlaying;
+          updateMusicUI();
+        });
+      }
+
+      // Save Draft
+      var saveBtn = document.getElementById('save-draft-btn');
+      var saveText = document.getElementById('save-draft-text');
+      var headerStatus = document.getElementById('header-draft-status');
+      if (saveBtn && saveText) {
+        saveBtn.addEventListener('click', function () {
+          saveText.textContent = 'Draft Saved';
+          if (headerStatus) headerStatus.textContent = 'Saved Just Now';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
